@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_JD	Launch_Date	LV_Type	Variant	Fairing	Flight_ID	Flight	Mission	FlightCode	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Perigee	Apogee	Apoflag	Inc	Azimuth	Range	RangeFlag	Dest	OrbMass	OrbPay	Agency	LaunchCode	FailCode	Group	Category	LTCite	Cite	Notes
-# Updated 2026 Nov 15 1017:30
+# Updated 2026 Nov 19 0316:21
 1942-A01  	2430523.95 	1942 Jun 13 1052	A-4	-	-	2	-	-	-	-	HVP	P7	-	-	      -	      1	 	-	   -	    -	 	-	   0.000 	   0.000 	WEHR	MF  	U	-	Test	TTaylor	-	-
 1942-A02  	2430587.97 	1942 Aug 16 1115	A-4	-	-	3	-	-	-	-	HVP	P7	-	-	      -	     11	 	-	   -	    -	 	-	   0.000 	   0.000 	WEHR	MF  	U	-	Test	Stuhlinger	RocketTeam	-
 1942-S01  	2430636.12 	1942 Oct  3 1458	A-4	-	-	4	-	-	-	-	HVP	P7	-	-	      -	     85	 	-	   -	    -	 	-	   0.000 	   0.000 	WEHR	MS  	-	-	Test	Stuhlinger	AE1961A	-
@@ -75833,7 +75833,7 @@
 2026-108 	2461178.11 	2026 May 17 1443	Chang Zheng 8	-	-	Y8	Qianfan Xingzuo 09	Qianfan Jigui 10	-	-	HCSLS	LC1	-	-	    150	    840	 	 89.0 	   -	    -	 	-	   0.000 	   6.000 	ZHSH/CALT	OS  	-	G/C M	Sat LEO O	nasaspaceflight.com	-	-
 2026-109 	2461179.66 	2026 May 19 0352	Vega C	-	-	VV29	SMILE	SMILE	-	-	CSG	ZLV	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   2.300 	AVIO	OS  	-	G	Sat LEO D	spaceflightnow.com	-	-
 2026-110 	2461180.62 	2026 May 20 0246:19	Falcon 9	FT5	-	xxx/B1103.2  F640	Starlink-389	Starlink Group 17-42	V2MO 17-42 (24 Ku)	-	VSFBS	SLC4E	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  13.800 	SPX	OS  	-	C M	Sat SSO D	SpaceX	-	-
-2026-S235  	2461180.79 	2026 May 20 0701	Minuteman 3	-	-	-	Mk 12/21 RV?	GT256	GLORY TRIP 255	-	V	LF09?	-	-	      -	   1300	?	-	   -	    -	 	KMR	   0.000 	   0.000 	AFGSC	MS  	-	-	Op Test	vandenberg.af.mil	-	-
+2026-S235  	2461180.79 	2026 May 20 0701	Minuteman 3	-	-	-	Mk 12/21 RV?	GT256	GLORY TRIP 256	-	V	LF09?	-	-	      -	   1300	?	-	   -	    -	 	KMR	   0.000 	   0.000 	AFGSC	MS  	-	-	Op Test	vandenberg.af.mil	-	-
 2026-111 	2461181.92 	2026 May 21 1004:20	Falcon 9	FT5	-	xxx/B1077.28 F641	Starlink-390	Starlink Group 10-31	V2MO 10-31 (29 Ku)	-	CC	LC40	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  16.700 	SPX	OS  	-	C M	Sat LEO D	SpaceX	-	-
 2026-112 	2461182.90 	2026 May 22 0933	Electron	-	-	88	Viva La StriX	StriX-7	-	-	MAHIA	LC1B	-	-	    188	    575	 	 44.9 	   -	    -	 	-	   0.000 	   0.150 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-U02  	2461183.44 	2026 May 22 2230:20	Starship V3	-	-	B19/S39	Starship Flight 12	Ship 39	-	-	STB	OLP2	-	-	    -15	    194	 	 26.5 	   -	    -	 	-	   0.000 	 120.000 	SPX	OS  	-	C M	Sat LEO S	nasaspaceflight.com	-	-
@@ -76020,7 +76020,7 @@
 2026-245 	2461344.26 	2026 Oct 30 1821	GSLV Mk II	c	-	GSLV-F18	NVS-03	IRNSS-1L	-	-	SHAR	SLP	-	-	    178	  37896	 	 20.7 	   -	    -	 	-	   0.000 	   2.232 	ISRO/NSIL	OS  	-	CO/G	Sat GTO O	Wire	-	-
 2026-246 	2461344.67 	2026 Oct 31 0404:34	Falcon 9	FT5	-	xxx/B1093.18 F701	Starlink-429	Starlink Group 15-18	V2MO 15-18 (27 Ku)	-	VSFBS	SLC4E	-	-	    135	    271	 	 70.0 	   -	    -	 	-	   0.000 	  15.500 	SPX	OS  	-	C M	Sat LEO D	SpaceX	-	-
 2026-247 	2461347.20 	2026 Nov  2 1641	Electron	-	-	99	The Sea God Surveys	QPS-SAR-20	-	-	MAHIA	LC1A	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
-2026-248 	2461347.51 	2026 Nov  3 0015:18	Lijian-2	-	-	Y2	Qianfan Jigui 21	Qianfan Jigui 21	-	-	JQ	LC140	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   5.000 	ZKYT	OS  	-	C	Sat LEO O	nasaspaceflight.com	-	-
+2026-248 	2461347.51 	2026 Nov  3 0015:18	Lijian-2	-	-	Y2	Qianfan Jigui 21	Qianfan Jigui 21	-	-	JQ	LC140	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   5.000 	ZKYT	OS  	-	C M	Sat LEO O	nasaspaceflight.com	-	-
 2026-S267  	2461348.50 	2026 Nov  4?	SyLEx	-	-	2	DGA Test payload	-	-	-	CEL	-	-	-	      -	    200	?	-	   -	    -	 	-	   0.000 	   0.000 	ARIG	SS  	-	-	Test	nasaspaceflight.com	Wire	-
 2026-249 	2461350.17 	2026 Nov  5 1558	Chang Zheng 2C	-	-	Y84	YG51 7-9	YG51	-	-	XSC	LC3	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   2.000 	CALT	OS  	-	G	Sat LEO O	nasaspaceflight.com	-	-
 2026-250 	2461351.48 	2026 Nov  6 2337	Gushenxing-2	-	-	Y3	Guanlan Shiyan	Guanlan Shiyan	-	-	JQ	-	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.800 	XIDO	OS  	-	C	Sat LEO D	nasaspaceflight.com	-	-
@@ -76028,7 +76028,10 @@
 2026-252 	2461352.06 	2026 Nov  7 1325?	Soyuz-2-1B	Fregat	-	-	Kosmos-2621	Glonass	-	-	GIK-1	LC43/3	-	-	     56	    222	 	 64.8 	   -	    -	 	-	   0.000 	   5.930 	FKA	OS  	-	G	Sat MEO SO	nasaspaceflight.com	-	-
 2026-253 	2461353.35 	2026 Nov  8 2024	Chang Zheng 12	-	-	Y11	WHDW 29	WHDW 29	-	-	HCSLS	LC2	-	-	    180	    929	 	 50.0 	   -	    -	 	-	   0.000 	   2.000 	ZHSH/SAST	OS  	-	G M	Sat LEO P	nasaspaceflight.com	xinhuanet.com	-
 2026-254 	2461355.99 	2026 Nov 11 1141	Chang Zheng 2D	b	-	Y108	Tanluzhe	Tanluzhe	-	-	JQ	LC43/94	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   1.300 	SAST	OS  	-	G	Sat SSO D	nasaspaceflight.com	-	-
+2026-S268  	2461356.38 	2026 Nov 11 2109	Black Brant VC	-	-	SYSTER/COUSIN	SYSTER/COUSIN	-	-	-	ESR	-	-	-	      -	    183	 	-	   -	    -	 	-	   0.000 	   0.000 	SSC/DLR	SS  	-	KTH/CLASP/Ivchenko	Ionos	ssc.se	-	-
 2026-255 	2461356.69 	2026 Nov 12 0436:30	Falcon 9	FT5	-	xxx/B1103.7  F703	USSF-627	SBST R-5	-	-	VSFBS	SLC4E	-	-	    300	    300	?	 70.0 	   -	    -	 	-	   0.000 	  16.000 	SPX	OS  	-	CX/G	Sat LEO D	nasaspaceflight.com	-	-
 2026-256 	2461358.45 	2026 Nov 13 2247:36	Starship V3	-	-	B22/S42	Starship Flight 15	Ship 42	Starlink Group 31-2	-	STB	OLP2	-	-	    -40	    278	 	 30.5 	   -	    -	 	-	   0.000 	 120.000 	SPX	OS  	-	C M	Sat LEO D	nasaspaceflight.com	-	-
 2026-257 	2461358.55 	2026 Nov 14 0116:15	Soyuz-2-1B	Fregat	-	-	KOEN/Kinosputnik	Soyuz Rideshare 17	-	-	VOST	PU1S	-	-	     12	    196	 	 96.0 	   -	    -	 	-	   0.000 	   3.000 	GKLS/FKA	OS  	-	G	Sat SSO SD	nasaspaceflight.com	-	-
 2026-258 	2461358.73 	2026 Nov 14 0530	Electron	-	-	100	The Mountain God Rises	QPS-SAR-19	-	-	MAHIA	LC1A	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
+2026-F07  	2461360.24 	2026 Nov 15 1740	Vulcan Centaur VC6L	-	-	V-012	Amazon Leo LV-01	Vulcan LEO 1	-	-	CC	SLC41	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  20.000 	ULAD	OF  	-	C M	Sat LEO D	Wire	-	-
+2026-S269  	2461362.79 	2026 Nov 18 0701	Minuteman 3	-	-	-	Mk 12/21 RV?	GT257	GLORY TRIP 257	-	V	LF10?	-	-	      -	   1300	?	-	   -	    -	 	KMR	   0.000 	   0.000 	AFGSC	MS  	-	-	Op Test	vandenberg.af.mil	-	-

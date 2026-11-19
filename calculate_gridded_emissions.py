@@ -60,6 +60,8 @@ class InputData:
 
         self.session = requests.Session() 
         df_rcat = self.scrape_jsr("https://planet4589.org/space/gcat/tsv/cat/rcat.tsv",self.session)
+        df_lcat = self.scrape_jsr("https://planet4589.org/space/gcat/tsv/cat/lcat.tsv", self.session)
+        df_rcat = pd.concat([df_rcat, df_lcat], ignore_index=True)
         self.reusable_landing_dict = {}
         reusable_df = self.dsl[self.dsl["Rocket_Name"].isin(["Falcon 9", "Falcon Heavy", "New Glenn 7x2", "Starship V1.0", "Starship V2"])].copy()
 
@@ -70,7 +72,7 @@ class InputData:
 
             def reusable_dest(stage):
                 stage_row = df_launch[df_launch["PLName"].str.contains(stage, case=False, na=False)]
-                dest = stage_row["Dest"].values[0]
+                dest = stage_row["Dest"].values.astype(str)[0]
                 if "LZ" in dest:
                     return "ground"
                 if dest.startswith("STB"):
@@ -82,15 +84,12 @@ class InputData:
                 else:
                     raise ValueError(f"Unknown reentry method for {cospar_id} - {stage_row['Status'].values} - {stage_row['Dest'].values}")
             
-            if cospar_id == "2023-F05": # This Starship V1.0 booster exploded.
-                self.reusable_landing_dict[cospar_id] = "expended"
-            
-            elif cospar_id in ["2024-U01","2024-U03","2024-U06","2025-U02","2025-U03","2025-U04"]: # These had soft splashdowns in Gulf Of Mexico.
+            if cospar_id in ["2024-U01","2024-U03","2024-U06","2025-U02","2025-U03","2025-U04"]: # These had soft splashdowns in Gulf Of Mexico.
                 self.reusable_landing_dict[cospar_id] = "super heavy splashdown"
 
             elif len(df_launch) == 1: # Falcon 9 or New Glenn 7x2
                 stage_tags = {"Falcon 9": "St1", "New Glenn 7x2": "GS1", "Starship V1.0": "Super Heavy", "Starship V2": "Super Heavy"}
-                self.reusable_landing_dict[cospar_id] = reusable_dest(stage_tags[row.Rocket_Name])
+                self.reusable_landing_dict[cospar_id] = reusable_dest(stage_tags[str(row.Rocket_Name)])
 
             elif len(df_launch) == 3: # Falcon Heavy. Sometimes different stages re-enter differently.
                 
@@ -455,7 +454,7 @@ class OutputEmis:
                 (False, True,  True,  True,  True , True):  5
             }
             # Look up configuration safely
-            rocket_config_type = config_map.get(stages)
+            rocket_config_type = config_map.get(stages) # type: ignore
 
             if rocket_config_type is None:
                 raise IndexError(f"Incorrect rocket configuration for {launch_rocket} (stages={stages})")
@@ -528,6 +527,8 @@ class OutputEmis:
                 beco_minus_one = 19.0
             elif launch_rocket == "H-IIA 2024": # https://www.jaxa.jp/countdown/f14/overview/sequence_e.html
                 beco_minus_one = 72.0
+            else:
+                raise ValueError(f"Unexpected rocket with -1 stage {launch_rocket}.")
 
             self.extra_booster_alt_index = get_alt_index(beco_minus_one, self.fine_grid_top_alt, self.fine_grid_bot_alt)
             self.fine_grid_mass_stages[6] = normalize_mass(self.fine_grid_mass[:self.extra_booster_alt_index].copy(), 100)

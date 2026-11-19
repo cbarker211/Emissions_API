@@ -359,7 +359,7 @@ class import_launches:
         df_vehicles = self.scrape_jsr("https://planet4589.org/space/gcat/tsv/tables/lvs.tsv",self.session) 
         df_stages   = self.scrape_jsr("https://planet4589.org/space/gcat/tsv/tables/stages.tsv",self.session)
         df_engines  = self.scrape_jsr("https://planet4589.org/space/gcat/tsv/tables/engines.tsv",self.session)
-        ratio_used, total_stages = 0, 0
+        self.stage_records = []
         prop_stages, prop_launches = Counter(), Counter()
         launch_counts = Counter(zip(vehicle_names, vehicle_variants))
         #Loop over all rockets, and pull the information for each.
@@ -380,7 +380,7 @@ class import_launches:
                     f"Stage{j} Propellant Mass": 0,
                     f"Stage{j} Stage Mass":      0,
                 })
-            ratio_stages = {}
+            ratio_stages, stage_names = {}, {}
             rocket_oxidisers = set()
             # First find the vehicle and its stages in the vehicles databases.
             df_vehicle = df_vehicles[(df_vehicles["#LV_Name"] == name) & (df_vehicles["LV_Variant"] == variant)].reset_index()
@@ -427,7 +427,6 @@ class import_launches:
                 if launch_mass != None:
                     launch_mass = launch_mass * int(row["Multiplicity"])   
                 
-                total_stages += 1
                 # Going to use a constant mass ratio when we have the launch mass but not the dry.
                 # Jonathan McDowell said this is a reasonable estimate.
                 if launch_mass is not None and dry_mass is None:
@@ -462,6 +461,8 @@ class import_launches:
                 temp_dict[f"Stage{stage_number} Stage Mass"] = dry_mass
                 if dry_mass is not None and launch_mass is not None:
                     temp_dict[f"Stage{stage_number} Propellant Mass"] = launch_mass - dry_mass
+
+                stage_names[stage_number] = (row["Stage_Name"], int(row["Multiplicity"]))
 
                 # Get the propellant info from the engine database.
                 df_engine = df_engines[df_engines["#Name"] == df_stage["Engine"].values[0]]
@@ -503,9 +504,17 @@ class import_launches:
             # Handle any incomplete/incorrect propellant/stage mass information.
             temp_dict = update_mass_info(temp_dict, temp_dict["name"], variant)
             
-            for stage_number, ratio_mass in ratio_stages.items():
-                if temp_dict[f"Stage{stage_number} Stage Mass"] == ratio_mass:
-                    ratio_used += 1
+            for stage_number, (stage_name, mult) in stage_names.items():
+                dry  = temp_dict[f"Stage{stage_number} Stage Mass"]
+                prop = temp_dict[f"Stage{stage_number} Propellant Mass"]
+                if not dry:
+                    continue
+                used_ratio = stage_number in ratio_stages and dry == ratio_stages[stage_number]
+                self.stage_records.append({
+                    "Stage_Name": stage_name, "Stage_No": stage_number,
+                    "Launch_Mass": (prop + dry) / mult, "Dry_Mass": dry / mult,
+                    "Ratio_Used": used_ratio,
+                })
 
             # Find the event altitude information and look up configuration
             stage_alts = {key: stage_alt_dict.get(f"{name} {variant} {key}", np.nan) for key in ['BECO', 'MECO', 'SEI1', 'SECO']}
@@ -524,7 +533,10 @@ class import_launches:
 
             # Update the rocket list.   
             self.unique_rocket_list.append(temp_dict) 
-        print(f"Used launch/dry mass ratio for {ratio_used}/{total_stages} stages.")
+
+        df_ratio = pd.DataFrame(self.stage_records).drop_duplicates("Stage_Name")
+        df_ratio.to_csv("./databases/stage_mass_ratios.csv", index=False)
+        print(f"Used launch/dry mass ratio for {df_ratio['Ratio_Used'].sum()}/{len(df_ratio)} unique stages.")
         
         # Print the oxidisers used for kerosene.
         print(f"{'Oxidiser':<12} {'Stages':>6} {'Launches':>8}")

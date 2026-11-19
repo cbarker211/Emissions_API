@@ -1,5 +1,5 @@
 #LV_Name	LV_Family	LV_Manufacturer	LV_Variant	LV_Alias	LV_Min_Stage	LV_Max_Stage	Length	LFlag	Diameter	DFlag	Launch_Mass	MFlag	LEO_Capacity	GTO_Capacity	TO_Thrust	Class	Apogee	Range	GenericName
-# Updated 2026 Nov 15 1017:02
+# Updated 2026 Nov 19 0315:54
 ?	Unknown             	-	-	-	  1	1	  0.0 	 	 0.00 	 	     0.0 	 	       0 	       0 	       0 	R	     0 	-	-
 Unknown	Unknown             	-	-	-	  1	1	  0.0 	 	 0.00 	 	     0.0 	 	       0 	       0 	       0 	R	     0 	-	-
 N-1 11A52	N-1                 	OKB1	-	-	  1	3	105.3 	 	14.00 	 	  2788.0 	 	   70000 	       0 	   45300 	O	   200 	-	N-1
@@ -55,6 +55,7 @@ Vulcan Centaur VC0S	Vulcan	ULAD	-	-	  1	2	 67.0 	 	 5.40 	 	   592.7 	 	   27200
 Vulcan Centaur VC2S	Vulcan	ULAD	-	-	  0	2	 67.0 	 	 5.40 	 	   698.7 	 	   27200 	   15300 	    8888 	O	 40000 	-	Vulcan
 Vulcan Centaur VC4S	Vulcan	ULAD	-	-	  0	2	 67.0 	 	 5.40 	 	   804.8 	 	   27200 	   15300 	   13288 	O	 40000 	-	Vulcan
 Vulcan Centaur VC6S	Vulcan	ULAD	-	-	  0	2	 67.0 	 	 5.40 	 	   910.8 	 	   27200 	   15300 	   17688 	O	 40000 	-	Vulcan
+Vulcan Centaur VC6L	Vulcan	ULAD	-	-	  0	2	 65.5 	 	 5.40 	 	   910.8 	 	   27200 	   15300 	   17688 	O	 40000 	-	Vulcan
 Ariane 5G	Ariane5             	EADSL	-	-	  0	2	 45.7 	 	 5.40 	 	   746.0 	 	   10000 	    6200 	   11400 	O	 40000 	-	Ariane 5/6
 Ariane 5G+	Ariane5             	EADSL	-	-	  0	2	 45.7 	 	 5.40 	 	   746.0 	 	   10000 	    6200 	   11400 	O	 40000 	-	Ariane 5/6
 Ariane 5GS	Ariane5             	EADSL	-	-	  0	2	 45.7 	 	 5.40 	 	   746.0 	 	   10000 	    6200 	   11400 	O	 40000 	-	Ariane 5/6
