@@ -134,7 +134,7 @@
                 "date": "2018-01-08T01:00:00Z",
                 "id": "2018-001",
                 "name": "Falcon 9 Fairing F9-046",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -152,7 +152,7 @@
                 "date": "2018-01-08T01:00:00Z",
                 "id": "2018-001",
                 "name": "Falcon 9 Fairing F9-046",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -267,7 +267,7 @@
                 "date": "2018-01-09T03:24:33Z",
                 "id": "2018-002",
                 "name": "CZ-2D Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -275,9 +275,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -285,7 +285,7 @@
                 "date": "2018-01-09T03:24:33Z",
                 "id": "2018-002",
                 "name": "CZ-2D Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -293,9 +293,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             }
@@ -508,7 +508,7 @@
                 "date": "2018-01-11T23:18:04Z",
                 "id": "2018-003",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -516,9 +516,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -526,7 +526,7 @@
                 "date": "2018-01-11T23:18:04Z",
                 "id": "2018-003",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -534,9 +534,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -858,7 +858,7 @@
                 "date": "2018-01-12T03:59:00Z",
                 "id": "2018-004",
                 "name": "PSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -866,9 +866,9 @@
                 "emissions": {
                     "NOx": 0.225,
                     "Al2O3": 0.118125,
-                    "BC": 0.023062,
-                    "Cl": 0.008438,
-                    "HCl": 0.0045,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.39375
                 }
             },
@@ -876,7 +876,7 @@
                 "date": "2018-01-12T03:59:00Z",
                 "id": "2018-004",
                 "name": "PSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -884,9 +884,9 @@
                 "emissions": {
                     "NOx": 0.225,
                     "Al2O3": 0.118125,
-                    "BC": 0.023062,
-                    "Cl": 0.008438,
-                    "HCl": 0.0045,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.39375
                 }
             },
@@ -912,7 +912,7 @@
                 "date": "2018-01-12T22:11:00Z",
                 "id": "2018-005",
                 "name": "Delta IV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -920,9 +920,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -930,7 +930,7 @@
                 "date": "2018-01-12T22:11:00Z",
                 "id": "2018-005",
                 "name": "Delta IV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -938,9 +938,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -1099,7 +1099,7 @@
                 "date": "2018-01-13T07:10:00Z",
                 "id": "2018-006",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1107,9 +1107,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -1117,7 +1117,7 @@
                 "date": "2018-01-13T07:10:00Z",
                 "id": "2018-006",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1125,9 +1125,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -1314,7 +1314,7 @@
                 "date": "2018-01-17T21:06:11Z",
                 "id": "2018-007",
                 "name": "Epsilon Fairing Half",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1322,9 +1322,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             },
@@ -1332,7 +1332,7 @@
                 "date": "2018-01-17T21:06:11Z",
                 "id": "2018-007",
                 "name": "Epsilon Fairing Half",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1340,9 +1340,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             }
@@ -1465,7 +1465,7 @@
                 "date": "2018-01-19T04:12:50Z",
                 "id": "2018-008",
                 "name": "CZ-11 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1473,9 +1473,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -1483,7 +1483,7 @@
                 "date": "2018-01-19T04:12:50Z",
                 "id": "2018-008",
                 "name": "CZ-11 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1491,9 +1491,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -1634,7 +1634,7 @@
                 "date": "2018-01-20T00:48:00Z",
                 "id": "2018-009",
                 "name": "4-m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1642,9 +1642,9 @@
                 "emissions": {
                     "NOx": 0.461,
                     "Al2O3": 0.242025,
-                    "BC": 0.047252,
-                    "Cl": 0.017287,
-                    "HCl": 0.00922,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.80675
                 }
             },
@@ -1652,7 +1652,7 @@
                 "date": "2018-01-20T00:48:00Z",
                 "id": "2018-009",
                 "name": "4-m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1660,9 +1660,9 @@
                 "emissions": {
                     "NOx": 0.461,
                     "Al2O3": 0.242025,
-                    "BC": 0.047252,
-                    "Cl": 0.017287,
-                    "HCl": 0.00922,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.80675
                 }
             }
@@ -1767,7 +1767,7 @@
                 "date": "2018-01-21T01:43:00Z",
                 "id": "2018-010",
                 "name": "Electron Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1775,9 +1775,9 @@
                 "emissions": {
                     "NOx": 0.0088,
                     "Al2O3": 0.00462,
-                    "BC": 0.000902,
-                    "Cl": 0.00033,
-                    "HCl": 0.000176,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.015399999999999999
                 }
             },
@@ -1785,7 +1785,7 @@
                 "date": "2018-01-21T01:43:00Z",
                 "id": "2018-010",
                 "name": "Electron Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -1793,9 +1793,9 @@
                 "emissions": {
                     "NOx": 0.0088,
                     "Al2O3": 0.00462,
-                    "BC": 0.000902,
-                    "Cl": 0.00033,
-                    "HCl": 0.000176,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.015399999999999999
                 }
             }
@@ -2050,7 +2050,7 @@
                 "date": "2018-01-25T05:39:05Z",
                 "id": "2018-011",
                 "name": "CZ-2C fairing half",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2058,9 +2058,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -2068,7 +2068,7 @@
                 "date": "2018-01-25T05:39:05Z",
                 "id": "2018-011",
                 "name": "CZ-2C fairing half",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2076,9 +2076,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -2086,7 +2086,7 @@
                 "date": "2018-01-25T22:20:00Z",
                 "id": "2018-012",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2094,9 +2094,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             },
@@ -2104,7 +2104,7 @@
                 "date": "2018-01-25T22:20:00Z",
                 "id": "2018-012",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2112,9 +2112,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             }
@@ -2288,7 +2288,7 @@
                 "date": "2018-01-31T21:25:00Z",
                 "id": "2018-013",
                 "name": "Falcon 9 Fairing F9-050",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -2306,7 +2306,7 @@
                 "date": "2018-01-31T21:25:00Z",
                 "id": "2018-013",
                 "name": "Falcon 9 Fairing F9-050",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -2511,7 +2511,7 @@
                 "date": "2018-02-01T02:07:18Z",
                 "id": "2018-014",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2519,9 +2519,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -2529,7 +2529,7 @@
                 "date": "2018-02-01T02:07:18Z",
                 "id": "2018-014",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2537,9 +2537,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -2680,7 +2680,7 @@
                 "date": "2018-02-02T07:51:04Z",
                 "id": "2018-015",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2688,9 +2688,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -2698,7 +2698,7 @@
                 "date": "2018-02-02T07:51:04Z",
                 "id": "2018-015",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2706,9 +2706,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             }
@@ -2867,7 +2867,7 @@
                 "date": "2018-02-03T05:03:00Z",
                 "id": "2018-016",
                 "name": "SS-520 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2875,9 +2875,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -2885,7 +2885,7 @@
                 "date": "2018-02-03T05:03:00Z",
                 "id": "2018-016",
                 "name": "SS-520 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -2893,9 +2893,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -3059,7 +3059,7 @@
                 "date": "2018-02-06T20:45:00Z",
                 "id": "2018-017",
                 "name": "Falcon Heavy Fairing FH-001",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -3077,7 +3077,7 @@
                 "date": "2018-02-06T20:45:00Z",
                 "id": "2018-017",
                 "name": "Falcon Heavy Fairing FH-001",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -3346,7 +3346,7 @@
                 "date": "2018-02-12T05:03:04Z",
                 "id": "2018-018",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -3354,9 +3354,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -3364,7 +3364,7 @@
                 "date": "2018-02-12T05:03:04Z",
                 "id": "2018-018",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -3372,9 +3372,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -3587,7 +3587,7 @@
                 "date": "2018-02-13T08:13:33Z",
                 "id": "2018-019",
                 "name": "Progress Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -3595,9 +3595,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             },
@@ -3605,7 +3605,7 @@
                 "date": "2018-02-13T08:13:33Z",
                 "id": "2018-019",
                 "name": "Progress Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -3613,9 +3613,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             }
@@ -3784,7 +3784,7 @@
                 "date": "2018-02-22T14:17:00Z",
                 "id": "2018-020",
                 "name": "Falcon 9 Fairing F9-049",
-                "category": "C",
+                "category": "F",
                 "smc": true,
                 "location": 5,
                 "ablation": 0.0,
@@ -3802,7 +3802,7 @@
                 "date": "2018-02-22T14:17:00Z",
                 "id": "2018-020",
                 "name": "Falcon 9 Fairing F9-049",
-                "category": "C",
+                "category": "F",
                 "smc": true,
                 "location": 5,
                 "ablation": 0.0,
@@ -3971,7 +3971,7 @@
                 "date": "2018-02-27T04:34:00Z",
                 "id": "2018-021",
                 "name": "4S Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -3979,9 +3979,9 @@
                 "emissions": {
                     "NOx": 0.28,
                     "Al2O3": 0.147,
-                    "BC": 0.0287,
-                    "Cl": 0.0105,
-                    "HCl": 0.0056,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.48999999999999994
                 }
             },
@@ -3989,7 +3989,7 @@
                 "date": "2018-02-27T04:34:00Z",
                 "id": "2018-021",
                 "name": "4S Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -3997,9 +3997,9 @@
                 "emissions": {
                     "NOx": 0.28,
                     "Al2O3": 0.147,
-                    "BC": 0.0287,
-                    "Cl": 0.0105,
-                    "HCl": 0.0056,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.48999999999999994
                 }
             }
@@ -4271,7 +4271,7 @@
                 "date": "2018-03-01T22:02:00Z",
                 "id": "2018-022",
                 "name": "5-m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -4279,9 +4279,9 @@
                 "emissions": {
                     "NOx": 0.7048,
                     "Al2O3": 0.37002,
-                    "BC": 0.072242,
-                    "Cl": 0.02643,
-                    "HCl": 0.014096,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 1.2333999999999998
                 }
             },
@@ -4289,7 +4289,7 @@
                 "date": "2018-03-01T22:02:00Z",
                 "id": "2018-022",
                 "name": "5-m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -4297,9 +4297,9 @@
                 "emissions": {
                     "NOx": 0.7048,
                     "Al2O3": 0.37002,
-                    "BC": 0.072242,
-                    "Cl": 0.02643,
-                    "HCl": 0.014096,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 1.2333999999999998
                 }
             }
@@ -4491,7 +4491,7 @@
                 "date": "2018-03-06T05:33:00Z",
                 "id": "2018-023",
                 "name": "Falcon 9 Fairing F9-051",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -4509,7 +4509,7 @@
                 "date": "2018-03-06T05:33:00Z",
                 "id": "2018-023",
                 "name": "Falcon 9 Fairing F9-051",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -4737,7 +4737,7 @@
                 "date": "2018-03-09T17:10:06Z",
                 "id": "2018-024",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -4745,9 +4745,9 @@
                 "emissions": {
                     "NOx": 0.34,
                     "Al2O3": 0.1785,
-                    "BC": 0.03485,
-                    "Cl": 0.01275,
-                    "HCl": 0.0068,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.595
                 }
             },
@@ -4755,7 +4755,7 @@
                 "date": "2018-03-09T17:10:06Z",
                 "id": "2018-024",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -4763,9 +4763,9 @@
                 "emissions": {
                     "NOx": 0.34,
                     "Al2O3": 0.1785,
-                    "BC": 0.03485,
-                    "Cl": 0.01275,
-                    "HCl": 0.0068,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.595
                 }
             }
@@ -5047,7 +5047,7 @@
                 "date": "2018-03-17T07:10:04Z",
                 "id": "2018-025",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5055,9 +5055,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -5065,7 +5065,7 @@
                 "date": "2018-03-17T07:10:04Z",
                 "id": "2018-025",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5073,9 +5073,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             }
@@ -5270,7 +5270,7 @@
                 "date": "2018-03-21T17:44:23Z",
                 "id": "2018-026",
                 "name": "Soyuz TM Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5278,9 +5278,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -5288,7 +5288,7 @@
                 "date": "2018-03-21T17:44:23Z",
                 "id": "2018-026",
                 "name": "Soyuz TM Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5296,9 +5296,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -5726,7 +5726,7 @@
                 "date": "2018-03-29T11:26:00Z",
                 "id": "2018-027",
                 "name": "GSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5734,9 +5734,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -5744,7 +5744,7 @@
                 "date": "2018-03-29T11:26:00Z",
                 "id": "2018-027",
                 "name": "GSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5752,9 +5752,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -5780,7 +5780,7 @@
                 "date": "2018-03-29T17:38:42Z",
                 "id": "2018-028",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5788,9 +5788,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             },
@@ -5798,7 +5798,7 @@
                 "date": "2018-03-29T17:38:42Z",
                 "id": "2018-028",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5806,9 +5806,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             },
@@ -5924,7 +5924,7 @@
                 "date": "2018-03-29T17:56:04Z",
                 "id": "2018-029",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5932,9 +5932,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -5942,7 +5942,7 @@
                 "date": "2018-03-29T17:56:04Z",
                 "id": "2018-029",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -5950,9 +5950,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -6075,7 +6075,7 @@
                 "date": "2018-03-30T14:13:51Z",
                 "id": "2018-030",
                 "name": "Falcon 9 Fairing F9-053",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -6093,7 +6093,7 @@
                 "date": "2018-03-30T14:13:51Z",
                 "id": "2018-030",
                 "name": "Falcon 9 Fairing F9-053",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -6226,7 +6226,7 @@
                 "date": "2018-03-31T03:22:08Z",
                 "id": "2018-031",
                 "name": "CZ-4C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -6234,9 +6234,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -6244,7 +6244,7 @@
                 "date": "2018-03-31T03:22:08Z",
                 "id": "2018-031",
                 "name": "CZ-4C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -6252,9 +6252,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             }
@@ -6641,7 +6641,7 @@
                 "date": "2018-04-05T21:34:07Z",
                 "id": "2018-033",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -6649,9 +6649,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             },
@@ -6659,7 +6659,7 @@
                 "date": "2018-04-05T21:34:07Z",
                 "id": "2018-033",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -6667,9 +6667,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             }
@@ -6874,7 +6874,7 @@
                 "date": "2018-04-10T04:25:03Z",
                 "id": "2018-034",
                 "name": "CZ-4C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -6882,9 +6882,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -6892,7 +6892,7 @@
                 "date": "2018-04-10T04:25:03Z",
                 "id": "2018-034",
                 "name": "CZ-4C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -6900,9 +6900,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             }
@@ -7151,7 +7151,7 @@
                 "date": "2018-04-11T22:34:00Z",
                 "id": "2018-035",
                 "name": "PSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -7159,9 +7159,9 @@
                 "emissions": {
                     "NOx": 0.225,
                     "Al2O3": 0.118125,
-                    "BC": 0.023062,
-                    "Cl": 0.008438,
-                    "HCl": 0.0045,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.39375
                 }
             },
@@ -7169,7 +7169,7 @@
                 "date": "2018-04-11T22:34:00Z",
                 "id": "2018-035",
                 "name": "PSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -7177,9 +7177,9 @@
                 "emissions": {
                     "NOx": 0.225,
                     "Al2O3": 0.118125,
-                    "BC": 0.023062,
-                    "Cl": 0.008438,
-                    "HCl": 0.0045,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.39375
                 }
             }
@@ -7374,7 +7374,7 @@
                 "date": "2018-04-14T23:13:00Z",
                 "id": "2018-036",
                 "name": "5-m Long Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -7382,9 +7382,9 @@
                 "emissions": {
                     "NOx": 0.7048,
                     "Al2O3": 0.37002,
-                    "BC": 0.072242,
-                    "Cl": 0.02643,
-                    "HCl": 0.014096,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 1.2333999999999998
                 }
             },
@@ -7392,7 +7392,7 @@
                 "date": "2018-04-14T23:13:00Z",
                 "id": "2018-036",
                 "name": "5-m Long Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -7400,9 +7400,9 @@
                 "emissions": {
                     "NOx": 0.7048,
                     "Al2O3": 0.37002,
-                    "BC": 0.072242,
-                    "Cl": 0.02643,
-                    "HCl": 0.014096,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 1.2333999999999998
                 }
             },
@@ -7729,7 +7729,7 @@
                 "date": "2018-04-18T22:12:00Z",
                 "id": "2018-037",
                 "name": "Briz-M Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -7737,9 +7737,9 @@
                 "emissions": {
                     "NOx": 0.4,
                     "Al2O3": 0.21,
-                    "BC": 0.041,
-                    "Cl": 0.015,
-                    "HCl": 0.008,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.7000000000000001
                 }
             },
@@ -7747,7 +7747,7 @@
                 "date": "2018-04-18T22:12:00Z",
                 "id": "2018-037",
                 "name": "Briz-M Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -7755,9 +7755,9 @@
                 "emissions": {
                     "NOx": 0.4,
                     "Al2O3": 0.21,
-                    "BC": 0.041,
-                    "Cl": 0.015,
-                    "HCl": 0.008,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.7000000000000001
                 }
             },
@@ -7783,7 +7783,7 @@
                 "date": "2018-04-18T22:51:30Z",
                 "id": "2018-038",
                 "name": "Falcon 9 Fairing F9-052",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -7801,7 +7801,7 @@
                 "date": "2018-04-18T22:51:30Z",
                 "id": "2018-038",
                 "name": "Falcon 9 Fairing F9-052",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -7998,7 +7998,7 @@
                 "date": "2018-04-25T17:57:51Z",
                 "id": "2018-039",
                 "name": "Rokot Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8006,9 +8006,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -8016,7 +8016,7 @@
                 "date": "2018-04-25T17:57:51Z",
                 "id": "2018-039",
                 "name": "Rokot Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8024,9 +8024,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -8167,7 +8167,7 @@
                 "date": "2018-04-26T04:42:00Z",
                 "id": "2018-040",
                 "name": "CZ-11 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8175,9 +8175,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -8185,7 +8185,7 @@
                 "date": "2018-04-26T04:42:00Z",
                 "id": "2018-040",
                 "name": "CZ-11 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8193,9 +8193,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -8490,7 +8490,7 @@
                 "date": "2018-05-03T16:06:05Z",
                 "id": "2018-041",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8498,9 +8498,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -8508,7 +8508,7 @@
                 "date": "2018-05-03T16:06:05Z",
                 "id": "2018-041",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8516,9 +8516,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -8659,7 +8659,7 @@
                 "date": "2018-05-05T11:05:01Z",
                 "id": "2018-042",
                 "name": "4-m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8667,9 +8667,9 @@
                 "emissions": {
                     "NOx": 0.461,
                     "Al2O3": 0.242025,
-                    "BC": 0.047252,
-                    "Cl": 0.017287,
-                    "HCl": 0.00922,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.80675
                 }
             },
@@ -8677,7 +8677,7 @@
                 "date": "2018-05-05T11:05:01Z",
                 "id": "2018-042",
                 "name": "4-m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8685,9 +8685,9 @@
                 "emissions": {
                     "NOx": 0.461,
                     "Al2O3": 0.242025,
-                    "BC": 0.047252,
-                    "Cl": 0.017287,
-                    "HCl": 0.00922,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.80675
                 }
             },
@@ -8851,7 +8851,7 @@
                 "date": "2018-05-08T18:28:40Z",
                 "id": "2018-043",
                 "name": "CZ-4C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8859,9 +8859,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -8869,7 +8869,7 @@
                 "date": "2018-05-08T18:28:40Z",
                 "id": "2018-043",
                 "name": "CZ-4C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -8877,9 +8877,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             }
@@ -8984,7 +8984,7 @@
                 "date": "2018-05-11T20:14:00Z",
                 "id": "2018-044",
                 "name": "Falcon 9 Fairing F9-055",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -9002,7 +9002,7 @@
                 "date": "2018-05-11T20:14:00Z",
                 "id": "2018-044",
                 "name": "Falcon 9 Fairing F9-055",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -9245,7 +9245,7 @@
                 "date": "2018-05-20T21:28:50Z",
                 "id": "2018-045",
                 "name": "CZ-4C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -9253,9 +9253,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -9263,7 +9263,7 @@
                 "date": "2018-05-20T21:28:50Z",
                 "id": "2018-045",
                 "name": "CZ-4C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -9271,9 +9271,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             }
@@ -9378,7 +9378,7 @@
                 "date": "2018-05-21T08:44:06Z",
                 "id": "2018-046",
                 "name": "Antares Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -9386,9 +9386,9 @@
                 "emissions": {
                     "NOx": 0.1942,
                     "Al2O3": 0.101955,
-                    "BC": 0.019906,
-                    "Cl": 0.007282,
-                    "HCl": 0.003884,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.33985
                 }
             },
@@ -9396,7 +9396,7 @@
                 "date": "2018-05-21T08:44:06Z",
                 "id": "2018-046",
                 "name": "Antares Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -9404,9 +9404,9 @@
                 "emissions": {
                     "NOx": 0.1942,
                     "Al2O3": 0.101955,
-                    "BC": 0.019906,
-                    "Cl": 0.007282,
-                    "HCl": 0.003884,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.33985
                 }
             },
@@ -9547,7 +9547,7 @@
                 "date": "2018-05-22T19:47:58Z",
                 "id": "2018-047",
                 "name": "Falcon 9 Fairing F9-056",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -9565,7 +9565,7 @@
                 "date": "2018-05-22T19:47:58Z",
                 "id": "2018-047",
                 "name": "Falcon 9 Fairing F9-056",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -9790,7 +9790,7 @@
                 "date": "2018-06-02T04:13:04Z",
                 "id": "2018-048",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -9798,9 +9798,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -9808,7 +9808,7 @@
                 "date": "2018-06-02T04:13:04Z",
                 "id": "2018-048",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -9816,9 +9816,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             }
@@ -10000,7 +10000,7 @@
                 "date": "2018-06-04T04:45:00Z",
                 "id": "2018-049",
                 "name": "Falcon 9 Fairing F9-057",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -10018,7 +10018,7 @@
                 "date": "2018-06-04T04:45:00Z",
                 "id": "2018-049",
                 "name": "Falcon 9 Fairing F9-057",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -10169,7 +10169,7 @@
                 "date": "2018-06-05T13:07:04Z",
                 "id": "2018-050",
                 "name": "CZ-3A Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -10177,9 +10177,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -10187,7 +10187,7 @@
                 "date": "2018-06-05T13:07:04Z",
                 "id": "2018-050",
                 "name": "CZ-3A Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -10195,9 +10195,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -10410,7 +10410,7 @@
                 "date": "2018-06-06T11:12:39Z",
                 "id": "2018-051",
                 "name": "Soyuz TM Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -10418,9 +10418,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -10428,7 +10428,7 @@
                 "date": "2018-06-06T11:12:39Z",
                 "id": "2018-051",
                 "name": "Soyuz TM Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -10436,9 +10436,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -10602,7 +10602,7 @@
                 "date": "2018-06-12T04:20:00Z",
                 "id": "2018-052",
                 "name": "4S Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -10610,9 +10610,9 @@
                 "emissions": {
                     "NOx": 0.28,
                     "Al2O3": 0.147,
-                    "BC": 0.0287,
-                    "Cl": 0.0105,
-                    "HCl": 0.0056,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.48999999999999994
                 }
             },
@@ -10620,7 +10620,7 @@
                 "date": "2018-06-12T04:20:00Z",
                 "id": "2018-052",
                 "name": "4S Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -10628,9 +10628,9 @@
                 "emissions": {
                     "NOx": 0.28,
                     "Al2O3": 0.147,
-                    "BC": 0.0287,
-                    "Cl": 0.0105,
-                    "HCl": 0.0056,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.48999999999999994
                 }
             }
@@ -10843,7 +10843,7 @@
                 "date": "2018-06-16T21:46:28Z",
                 "id": "2018-053",
                 "name": "14S737 Fairing?",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -10851,9 +10851,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -10861,7 +10861,7 @@
                 "date": "2018-06-16T21:46:28Z",
                 "id": "2018-053",
                 "name": "14S737 Fairing?",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -10869,9 +10869,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             }
@@ -11040,7 +11040,7 @@
                 "date": "2018-06-27T03:30:06Z",
                 "id": "2018-054",
                 "name": "CZ-2C fairing half",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -11048,9 +11048,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -11058,7 +11058,7 @@
                 "date": "2018-06-27T03:30:06Z",
                 "id": "2018-054",
                 "name": "CZ-2C fairing half",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -11066,9 +11066,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             }
@@ -11570,7 +11570,7 @@
                 "date": "2018-07-09T03:56:14Z",
                 "id": "2018-056",
                 "name": "CZ-2C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -11578,9 +11578,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -11588,7 +11588,7 @@
                 "date": "2018-07-09T03:56:14Z",
                 "id": "2018-056",
                 "name": "CZ-2C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -11596,9 +11596,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -11624,7 +11624,7 @@
                 "date": "2018-07-09T21:51:34Z",
                 "id": "2018-058",
                 "name": "Progress Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -11632,9 +11632,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             },
@@ -11642,7 +11642,7 @@
                 "date": "2018-07-09T21:51:34Z",
                 "id": "2018-058",
                 "name": "Progress Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -11650,9 +11650,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             },
@@ -11696,7 +11696,7 @@
                 "date": "2018-07-09T20:58:04Z",
                 "id": "2018-057",
                 "name": "CZ-3A Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -11704,9 +11704,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -11714,7 +11714,7 @@
                 "date": "2018-07-09T20:58:04Z",
                 "id": "2018-057",
                 "name": "CZ-3A Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -11722,9 +11722,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -12003,7 +12003,7 @@
                 "date": "2018-07-22T05:50:00Z",
                 "id": "2018-059",
                 "name": "Falcon 9 Fairing F9-058",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -12021,7 +12021,7 @@
                 "date": "2018-07-22T05:50:00Z",
                 "id": "2018-059",
                 "name": "Falcon 9 Fairing F9-058",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -12286,7 +12286,7 @@
                 "date": "2018-07-25T11:25:08Z",
                 "id": "2018-060",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -12294,9 +12294,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -12304,7 +12304,7 @@
                 "date": "2018-07-25T11:25:08Z",
                 "id": "2018-060",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -12312,9 +12312,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -12340,7 +12340,7 @@
                 "date": "2018-07-25T11:39:26Z",
                 "id": "2018-061",
                 "name": "Falcon 9 Fairing F9-059",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -12358,7 +12358,7 @@
                 "date": "2018-07-25T11:39:26Z",
                 "id": "2018-061",
                 "name": "Falcon 9 Fairing F9-059",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -12586,7 +12586,7 @@
                 "date": "2018-07-29T01:48:05Z",
                 "id": "2018-062",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -12594,9 +12594,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -12604,7 +12604,7 @@
                 "date": "2018-07-29T01:48:05Z",
                 "id": "2018-062",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -12612,9 +12612,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -12778,7 +12778,7 @@
                 "date": "2018-07-31T03:00:04Z",
                 "id": "2018-063",
                 "name": "CZ-4B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -12786,9 +12786,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -12796,7 +12796,7 @@
                 "date": "2018-07-31T03:00:04Z",
                 "id": "2018-063",
                 "name": "CZ-4B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -12804,9 +12804,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             }
@@ -12998,7 +12998,7 @@
                 "date": "2018-08-07T05:18:00Z",
                 "id": "2018-064",
                 "name": "Falcon 9 Fairing F9-061",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -13016,7 +13016,7 @@
                 "date": "2018-08-07T05:18:00Z",
                 "id": "2018-064",
                 "name": "Falcon 9 Fairing F9-061",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -13203,7 +13203,7 @@
                 "date": "2018-08-12T07:31:00Z",
                 "id": "2018-065",
                 "name": "Delta 5-m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -13211,9 +13211,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -13221,7 +13221,7 @@
                 "date": "2018-08-12T07:31:00Z",
                 "id": "2018-065",
                 "name": "Delta 5-m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -13229,9 +13229,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -13500,7 +13500,7 @@
                 "date": "2018-08-22T21:20:09Z",
                 "id": "2018-066",
                 "name": "Vega Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -13508,9 +13508,9 @@
                 "emissions": {
                     "NOx": 0.108,
                     "Al2O3": 0.0567,
-                    "BC": 0.01107,
-                    "Cl": 0.00405,
-                    "HCl": 0.00216,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.189
                 }
             },
@@ -13518,7 +13518,7 @@
                 "date": "2018-08-22T21:20:09Z",
                 "id": "2018-066",
                 "name": "Vega Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -13526,9 +13526,9 @@
                 "emissions": {
                     "NOx": 0.108,
                     "Al2O3": 0.0567,
-                    "BC": 0.01107,
-                    "Cl": 0.00405,
-                    "HCl": 0.00216,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.189
                 }
             }
@@ -13782,7 +13782,7 @@
                 "date": "2018-08-24T23:52:04Z",
                 "id": "2018-067",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -13790,9 +13790,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -13800,7 +13800,7 @@
                 "date": "2018-08-24T23:52:04Z",
                 "id": "2018-067",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -13808,9 +13808,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -14094,7 +14094,7 @@
                 "date": "2018-09-07T03:15:05Z",
                 "id": "2018-068",
                 "name": "CZ-2C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14102,9 +14102,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -14112,7 +14112,7 @@
                 "date": "2018-09-07T03:15:05Z",
                 "id": "2018-068",
                 "name": "CZ-2C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14120,9 +14120,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             }
@@ -14227,7 +14227,7 @@
                 "date": "2018-09-10T04:45:00Z",
                 "id": "2018-069",
                 "name": "Falcon 9 Fairing F9-062",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -14245,7 +14245,7 @@
                 "date": "2018-09-10T04:45:00Z",
                 "id": "2018-069",
                 "name": "Falcon 9 Fairing F9-062",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -14401,7 +14401,7 @@
                 "date": "2018-09-15T13:02:00Z",
                 "id": "2018-070",
                 "name": "10' PLF",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14409,9 +14409,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -14419,7 +14419,7 @@
                 "date": "2018-09-15T13:02:00Z",
                 "id": "2018-070",
                 "name": "10' PLF",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14427,9 +14427,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -14570,7 +14570,7 @@
                 "date": "2018-09-16T16:38:00Z",
                 "id": "2018-071",
                 "name": "PSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14578,9 +14578,9 @@
                 "emissions": {
                     "NOx": 0.225,
                     "Al2O3": 0.118125,
-                    "BC": 0.023062,
-                    "Cl": 0.008438,
-                    "HCl": 0.0045,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.39375
                 }
             },
@@ -14588,7 +14588,7 @@
                 "date": "2018-09-16T16:38:00Z",
                 "id": "2018-071",
                 "name": "PSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14596,9 +14596,9 @@
                 "emissions": {
                     "NOx": 0.225,
                     "Al2O3": 0.118125,
-                    "BC": 0.023062,
-                    "Cl": 0.008438,
-                    "HCl": 0.0045,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.39375
                 }
             }
@@ -14793,7 +14793,7 @@
                 "date": "2018-09-19T14:07:04Z",
                 "id": "2018-072",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14801,9 +14801,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -14811,7 +14811,7 @@
                 "date": "2018-09-19T14:07:04Z",
                 "id": "2018-072",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14819,9 +14819,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -14962,7 +14962,7 @@
                 "date": "2018-09-22T17:52:27Z",
                 "id": "2018-073",
                 "name": "5S-H Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14970,9 +14970,9 @@
                 "emissions": {
                     "NOx": 0.64,
                     "Al2O3": 0.336,
-                    "BC": 0.0656,
-                    "Cl": 0.024,
-                    "HCl": 0.0128,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 1.12
                 }
             },
@@ -14980,7 +14980,7 @@
                 "date": "2018-09-22T17:52:27Z",
                 "id": "2018-073",
                 "name": "5S-H Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -14988,9 +14988,9 @@
                 "emissions": {
                     "NOx": 0.64,
                     "Al2O3": 0.336,
-                    "BC": 0.0656,
-                    "Cl": 0.024,
-                    "HCl": 0.0128,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 1.12
                 }
             }
@@ -15213,7 +15213,7 @@
                 "date": "2018-09-25T22:38:00Z",
                 "id": "2018-074",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -15221,9 +15221,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             },
@@ -15231,7 +15231,7 @@
                 "date": "2018-09-25T22:38:00Z",
                 "id": "2018-074",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -15239,9 +15239,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             },
@@ -15400,7 +15400,7 @@
                 "date": "2018-09-29T04:13:30Z",
                 "id": "2018-075",
                 "name": "KZ-1 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -15408,9 +15408,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -15418,7 +15418,7 @@
                 "date": "2018-09-29T04:13:30Z",
                 "id": "2018-075",
                 "name": "KZ-1 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -15426,9 +15426,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -15738,7 +15738,7 @@
                 "date": "2018-10-08T02:21:28Z",
                 "id": "2018-076",
                 "name": "Falcon 9 Fairing F9-063",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -15756,7 +15756,7 @@
                 "date": "2018-10-08T02:21:28Z",
                 "id": "2018-076",
                 "name": "Falcon 9 Fairing F9-063",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -15907,7 +15907,7 @@
                 "date": "2018-10-09T02:43:03Z",
                 "id": "2018-077",
                 "name": "CZ-2C fairing half",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -15915,9 +15915,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -15925,7 +15925,7 @@
                 "date": "2018-10-09T02:43:03Z",
                 "id": "2018-077",
                 "name": "CZ-2C fairing half",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -15933,9 +15933,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             }
@@ -16217,7 +16217,7 @@
                 "date": "2018-10-15T04:23:04Z",
                 "id": "2018-078",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -16225,9 +16225,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -16235,7 +16235,7 @@
                 "date": "2018-10-15T04:23:04Z",
                 "id": "2018-078",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -16243,9 +16243,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -16440,7 +16440,7 @@
                 "date": "2018-10-17T04:15:00Z",
                 "id": "2018-079",
                 "name": "5-m Short Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -16448,9 +16448,9 @@
                 "emissions": {
                     "NOx": 0.7048,
                     "Al2O3": 0.37002,
-                    "BC": 0.072242,
-                    "Cl": 0.02643,
-                    "HCl": 0.014096,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 1.2333999999999998
                 }
             },
@@ -16458,7 +16458,7 @@
                 "date": "2018-10-17T04:15:00Z",
                 "id": "2018-079",
                 "name": "5-m Short Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -16466,9 +16466,9 @@
                 "emissions": {
                     "NOx": 0.7048,
                     "Al2O3": 0.37002,
-                    "BC": 0.072242,
-                    "Cl": 0.02643,
-                    "HCl": 0.014096,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 1.2333999999999998
                 }
             },
@@ -16645,7 +16645,7 @@
                 "date": "2018-10-20T01:45:28Z",
                 "id": "2018-080",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -16653,9 +16653,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             },
@@ -16663,7 +16663,7 @@
                 "date": "2018-10-20T01:45:28Z",
                 "id": "2018-080",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -16671,9 +16671,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             }
@@ -16837,7 +16837,7 @@
                 "date": "2018-10-24T22:57:00Z",
                 "id": "2018-081",
                 "name": "CZ-4B Y1 3.35m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -16845,9 +16845,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -16855,7 +16855,7 @@
                 "date": "2018-10-24T22:57:00Z",
                 "id": "2018-081",
                 "name": "CZ-4B Y1 3.35m Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -16863,9 +16863,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             }
@@ -17060,7 +17060,7 @@
                 "date": "2018-10-25T00:15:18Z",
                 "id": "2018-082",
                 "name": "14S737 Fairing?",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17068,9 +17068,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             },
@@ -17078,7 +17078,7 @@
                 "date": "2018-10-25T00:15:18Z",
                 "id": "2018-082",
                 "name": "14S737 Fairing?",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17086,9 +17086,9 @@
                 "emissions": {
                     "NOx": 0.2,
                     "Al2O3": 0.105,
-                    "BC": 0.0205,
-                    "Cl": 0.0075,
-                    "HCl": 0.004,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.35000000000000003
                 }
             }
@@ -17229,7 +17229,7 @@
                 "date": "2018-10-27T08:00:00Z",
                 "id": "2018-F02",
                 "name": "ZQ-1 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17237,9 +17237,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -17247,7 +17247,7 @@
                 "date": "2018-10-27T08:00:00Z",
                 "id": "2018-F02",
                 "name": "ZQ-1 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17255,9 +17255,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -17530,7 +17530,7 @@
                 "date": "2018-10-29T00:43:14Z",
                 "id": "2018-083",
                 "name": "CZ-2C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17538,9 +17538,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -17548,7 +17548,7 @@
                 "date": "2018-10-29T00:43:14Z",
                 "id": "2018-083",
                 "name": "CZ-2C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17556,9 +17556,9 @@
                 "emissions": {
                     "NOx": 0.16,
                     "Al2O3": 0.084,
-                    "BC": 0.0164,
-                    "Cl": 0.006,
-                    "HCl": 0.0032,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.28
                 }
             },
@@ -17584,7 +17584,7 @@
                 "date": "2018-10-29T04:08:00Z",
                 "id": "2018-084",
                 "name": "4S Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17592,9 +17592,9 @@
                 "emissions": {
                     "NOx": 0.14,
                     "Al2O3": 0.0735,
-                    "BC": 0.01435,
-                    "Cl": 0.00525,
-                    "HCl": 0.0028,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.24499999999999997
                 }
             },
@@ -17602,7 +17602,7 @@
                 "date": "2018-10-29T04:08:00Z",
                 "id": "2018-084",
                 "name": "4S Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17610,9 +17610,9 @@
                 "emissions": {
                     "NOx": 0.14,
                     "Al2O3": 0.0735,
-                    "BC": 0.01435,
-                    "Cl": 0.00525,
-                    "HCl": 0.0028,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.24499999999999997
                 }
             }
@@ -17825,7 +17825,7 @@
                 "date": "2018-11-01T15:57:04Z",
                 "id": "2018-085",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17833,9 +17833,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -17843,7 +17843,7 @@
                 "date": "2018-11-01T15:57:04Z",
                 "id": "2018-085",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -17851,9 +17851,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -18048,7 +18048,7 @@
                 "date": "2018-11-03T20:17:53Z",
                 "id": "2018-086",
                 "name": "14S737 Fairing?",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -18056,9 +18056,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -18066,7 +18066,7 @@
                 "date": "2018-11-03T20:17:53Z",
                 "id": "2018-086",
                 "name": "14S737 Fairing?",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -18074,9 +18074,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             }
@@ -18443,7 +18443,7 @@
                 "date": "2018-11-07T00:47:28Z",
                 "id": "2018-087",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -18451,9 +18451,9 @@
                 "emissions": {
                     "NOx": 0.34,
                     "Al2O3": 0.1785,
-                    "BC": 0.03485,
-                    "Cl": 0.01275,
-                    "HCl": 0.0068,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.595
                 }
             },
@@ -18461,7 +18461,7 @@
                 "date": "2018-11-07T00:47:28Z",
                 "id": "2018-087",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -18469,9 +18469,9 @@
                 "emissions": {
                     "NOx": 0.34,
                     "Al2O3": 0.1785,
-                    "BC": 0.03485,
-                    "Cl": 0.01275,
-                    "HCl": 0.0068,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.595
                 }
             }
@@ -18658,7 +18658,7 @@
                 "date": "2018-11-11T03:50:00Z",
                 "id": "2018-088",
                 "name": "Electron Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -18666,9 +18666,9 @@
                 "emissions": {
                     "NOx": 0.0088,
                     "Al2O3": 0.00462,
-                    "BC": 0.000902,
-                    "Cl": 0.00033,
-                    "HCl": 0.000176,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.015399999999999999
                 }
             },
@@ -18676,7 +18676,7 @@
                 "date": "2018-11-11T03:50:00Z",
                 "id": "2018-088",
                 "name": "Electron Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -18684,9 +18684,9 @@
                 "emissions": {
                     "NOx": 0.0088,
                     "Al2O3": 0.00462,
-                    "BC": 0.000902,
-                    "Cl": 0.00033,
-                    "HCl": 0.000176,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.015399999999999999
                 }
             }
@@ -18909,7 +18909,7 @@
                 "date": "2018-11-14T11:38:00Z",
                 "id": "2018-089",
                 "name": "GSLV-3 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -18917,9 +18917,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -18927,7 +18927,7 @@
                 "date": "2018-11-14T11:38:00Z",
                 "id": "2018-089",
                 "name": "GSLV-3 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -18935,9 +18935,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -19042,7 +19042,7 @@
                 "date": "2018-11-15T20:46:00Z",
                 "id": "2018-090",
                 "name": "Falcon 9 Fairing F9-065",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -19060,7 +19060,7 @@
                 "date": "2018-11-15T20:46:00Z",
                 "id": "2018-090",
                 "name": "Falcon 9 Fairing F9-065",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -19247,7 +19247,7 @@
                 "date": "2018-11-16T18:14:08Z",
                 "id": "2018-091",
                 "name": "Progress Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19255,9 +19255,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -19265,7 +19265,7 @@
                 "date": "2018-11-16T18:14:08Z",
                 "id": "2018-091",
                 "name": "Progress Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19273,9 +19273,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -19380,7 +19380,7 @@
                 "date": "2018-11-17T09:01:23Z",
                 "id": "2018-092",
                 "name": "Antares Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19388,9 +19388,9 @@
                 "emissions": {
                     "NOx": 0.1942,
                     "Al2O3": 0.101955,
-                    "BC": 0.019906,
-                    "Cl": 0.007282,
-                    "HCl": 0.003884,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.33985
                 }
             },
@@ -19398,7 +19398,7 @@
                 "date": "2018-11-17T09:01:23Z",
                 "id": "2018-092",
                 "name": "Antares Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19406,9 +19406,9 @@
                 "emissions": {
                     "NOx": 0.1942,
                     "Al2O3": 0.101955,
-                    "BC": 0.019906,
-                    "Cl": 0.007282,
-                    "HCl": 0.003884,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.33985
                 }
             },
@@ -19621,7 +19621,7 @@
                 "date": "2018-11-18T18:07:04Z",
                 "id": "2018-093",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19629,9 +19629,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -19639,7 +19639,7 @@
                 "date": "2018-11-18T18:07:04Z",
                 "id": "2018-093",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19647,9 +19647,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -19754,7 +19754,7 @@
                 "date": "2018-11-19T23:40:04Z",
                 "id": "2018-094",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19762,9 +19762,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -19772,7 +19772,7 @@
                 "date": "2018-11-19T23:40:04Z",
                 "id": "2018-094",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19780,9 +19780,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             }
@@ -19964,7 +19964,7 @@
                 "date": "2018-11-21T01:42:31Z",
                 "id": "2018-095",
                 "name": "Vega Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19972,9 +19972,9 @@
                 "emissions": {
                     "NOx": 0.108,
                     "Al2O3": 0.0567,
-                    "BC": 0.01107,
-                    "Cl": 0.00405,
-                    "HCl": 0.00216,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.189
                 }
             },
@@ -19982,7 +19982,7 @@
                 "date": "2018-11-21T01:42:31Z",
                 "id": "2018-095",
                 "name": "Vega Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -19990,9 +19990,9 @@
                 "emissions": {
                     "NOx": 0.108,
                     "Al2O3": 0.0567,
-                    "BC": 0.01107,
-                    "Cl": 0.00405,
-                    "HCl": 0.00216,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.189
                 }
             }
@@ -20202,7 +20202,7 @@
                 "date": "2018-11-29T04:27:30Z",
                 "id": "2018-096",
                 "name": "PSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -20210,9 +20210,9 @@
                 "emissions": {
                     "NOx": 0.225,
                     "Al2O3": 0.118125,
-                    "BC": 0.023062,
-                    "Cl": 0.008438,
-                    "HCl": 0.0045,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.39375
                 }
             },
@@ -20220,7 +20220,7 @@
                 "date": "2018-11-29T04:27:30Z",
                 "id": "2018-096",
                 "name": "PSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -20228,9 +20228,9 @@
                 "emissions": {
                     "NOx": 0.225,
                     "Al2O3": 0.118125,
-                    "BC": 0.023062,
-                    "Cl": 0.008438,
-                    "HCl": 0.0045,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.39375
                 }
             },
@@ -20371,7 +20371,7 @@
                 "date": "2018-11-30T02:27:34Z",
                 "id": "2018-097",
                 "name": "Rokot Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -20379,9 +20379,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -20389,7 +20389,7 @@
                 "date": "2018-11-30T02:27:34Z",
                 "id": "2018-097",
                 "name": "Rokot Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -20397,9 +20397,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -20726,7 +20726,7 @@
                 "date": "2018-12-03T11:31:52Z",
                 "id": "2018-098",
                 "name": "Soyuz TM Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -20734,9 +20734,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -20744,7 +20744,7 @@
                 "date": "2018-12-03T11:31:52Z",
                 "id": "2018-098",
                 "name": "Soyuz TM Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -20752,9 +20752,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -20780,7 +20780,7 @@
                 "date": "2018-12-03T18:34:05Z",
                 "id": "2018-099",
                 "name": "Falcon 9 Fairing F9-066",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -20798,7 +20798,7 @@
                 "date": "2018-12-03T18:34:05Z",
                 "id": "2018-099",
                 "name": "Falcon 9 Fairing F9-066",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -20949,7 +20949,7 @@
                 "date": "2018-12-04T20:37:07Z",
                 "id": "2018-100",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -20957,9 +20957,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             },
@@ -20967,7 +20967,7 @@
                 "date": "2018-12-04T20:37:07Z",
                 "id": "2018-100",
                 "name": "Ariane 5 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -20975,9 +20975,9 @@
                 "emissions": {
                     "NOx": 0.535,
                     "Al2O3": 0.280875,
-                    "BC": 0.054838,
-                    "Cl": 0.020062,
-                    "HCl": 0.0107,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.9362499999999999
                 }
             }
@@ -21342,7 +21342,7 @@
                 "date": "2018-12-07T04:12:00Z",
                 "id": "2018-102",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -21350,9 +21350,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -21360,7 +21360,7 @@
                 "date": "2018-12-07T04:12:00Z",
                 "id": "2018-102",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -21368,9 +21368,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -21486,7 +21486,7 @@
                 "date": "2018-12-07T18:23:00Z",
                 "id": "2018-103",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -21494,9 +21494,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -21504,7 +21504,7 @@
                 "date": "2018-12-07T18:23:00Z",
                 "id": "2018-103",
                 "name": "CZ-3B Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -21512,9 +21512,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -21660,7 +21660,7 @@
                 "date": "2018-12-16T06:33:00Z",
                 "id": "2018-104",
                 "name": "Electron Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -21668,9 +21668,9 @@
                 "emissions": {
                     "NOx": 0.0088,
                     "Al2O3": 0.00462,
-                    "BC": 0.000902,
-                    "Cl": 0.00033,
-                    "HCl": 0.000176,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.015399999999999999
                 }
             },
@@ -21678,7 +21678,7 @@
                 "date": "2018-12-16T06:33:00Z",
                 "id": "2018-104",
                 "name": "Electron Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -21686,9 +21686,9 @@
                 "emissions": {
                     "NOx": 0.0088,
                     "Al2O3": 0.00462,
-                    "BC": 0.000902,
-                    "Cl": 0.00033,
-                    "HCl": 0.000176,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.015399999999999999
                 }
             }
@@ -22064,7 +22064,7 @@
                 "date": "2018-12-19T10:40:00Z",
                 "id": "2018-105",
                 "name": "GSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22072,9 +22072,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -22082,7 +22082,7 @@
                 "date": "2018-12-19T10:40:00Z",
                 "id": "2018-105",
                 "name": "GSLV Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22090,9 +22090,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -22118,7 +22118,7 @@
                 "date": "2018-12-19T16:37:14Z",
                 "id": "2018-106",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22126,9 +22126,9 @@
                 "emissions": {
                     "NOx": 0.34,
                     "Al2O3": 0.1785,
-                    "BC": 0.03485,
-                    "Cl": 0.01275,
-                    "HCl": 0.0068,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.595
                 }
             },
@@ -22136,7 +22136,7 @@
                 "date": "2018-12-19T16:37:14Z",
                 "id": "2018-106",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22144,9 +22144,9 @@
                 "emissions": {
                     "NOx": 0.34,
                     "Al2O3": 0.1785,
-                    "BC": 0.03485,
-                    "Cl": 0.01275,
-                    "HCl": 0.0068,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.595
                 }
             }
@@ -22437,7 +22437,7 @@
                 "date": "2018-12-21T00:20:00Z",
                 "id": "2018-107",
                 "name": "Briz-M Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22445,9 +22445,9 @@
                 "emissions": {
                     "NOx": 0.4,
                     "Al2O3": 0.21,
-                    "BC": 0.041,
-                    "Cl": 0.015,
-                    "HCl": 0.008,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.7000000000000001
                 }
             },
@@ -22455,7 +22455,7 @@
                 "date": "2018-12-21T00:20:00Z",
                 "id": "2018-107",
                 "name": "Briz-M Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22463,9 +22463,9 @@
                 "emissions": {
                     "NOx": 0.4,
                     "Al2O3": 0.21,
-                    "BC": 0.041,
-                    "Cl": 0.015,
-                    "HCl": 0.008,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.7000000000000001
                 }
             },
@@ -22509,7 +22509,7 @@
                 "date": "2018-12-21T23:51:00Z",
                 "id": "2018-108",
                 "name": "CZ-11 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22517,9 +22517,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             },
@@ -22527,7 +22527,7 @@
                 "date": "2018-12-21T23:51:00Z",
                 "id": "2018-108",
                 "name": "CZ-11 Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22535,9 +22535,9 @@
                 "emissions": {
                     "NOx": 0.3512,
                     "Al2O3": 0.18438,
-                    "BC": 0.035998,
-                    "Cl": 0.01317,
-                    "HCl": 0.007024,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.6145999999999999
                 }
             }
@@ -22683,7 +22683,7 @@
                 "date": "2018-12-23T13:51:00Z",
                 "id": "2018-109",
                 "name": "Falcon 9 Fairing F9-064",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -22701,7 +22701,7 @@
                 "date": "2018-12-23T13:51:00Z",
                 "id": "2018-109",
                 "name": "Falcon 9 Fairing F9-064",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 5,
                 "ablation": 0.0,
@@ -22870,7 +22870,7 @@
                 "date": "2018-12-24T16:53:04Z",
                 "id": "2018-110",
                 "name": "CZ-3C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22878,9 +22878,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             },
@@ -22888,7 +22888,7 @@
                 "date": "2018-12-24T16:53:04Z",
                 "id": "2018-110",
                 "name": "CZ-3C Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -22896,9 +22896,9 @@
                 "emissions": {
                     "NOx": 0.3,
                     "Al2O3": 0.1575,
-                    "BC": 0.03075,
-                    "Cl": 0.01125,
-                    "HCl": 0.006,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.525
                 }
             }
@@ -23116,7 +23116,7 @@
                 "date": "2018-12-27T02:07:18Z",
                 "id": "2018-111",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -23124,9 +23124,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -23134,7 +23134,7 @@
                 "date": "2018-12-27T02:07:18Z",
                 "id": "2018-111",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -23142,9 +23142,9 @@
                 "emissions": {
                     "NOx": 0.36,
                     "Al2O3": 0.189,
-                    "BC": 0.0369,
-                    "Cl": 0.0135,
-                    "HCl": 0.0072,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.63
                 }
             },
@@ -23308,7 +23308,7 @@
                 "date": "2018-12-29T08:00:05Z",
                 "id": "2018-112",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -23316,9 +23316,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             },
@@ -23326,7 +23326,7 @@
                 "date": "2018-12-29T08:00:05Z",
                 "id": "2018-112",
                 "name": "Fairing",
-                "category": "C",
+                "category": "F",
                 "smc": false,
                 "location": 6,
                 "ablation": 0.3,
@@ -23334,9 +23334,9 @@
                 "emissions": {
                     "NOx": 0.15,
                     "Al2O3": 0.07875,
-                    "BC": 0.015375,
-                    "Cl": 0.005625,
-                    "HCl": 0.003,
+                    "BC": 0.0,
+                    "Cl": 0.0,
+                    "HCl": 0.0,
                     "Unablated_Mass": 0.2625
                 }
             }

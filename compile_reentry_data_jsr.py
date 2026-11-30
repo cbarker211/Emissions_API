@@ -782,10 +782,7 @@ class build_reentry_list:
             (jsr_data["Dest"].str.lower() != "lost")                                                # Jonathan said this means the same as the OX status tag.
         ]
 
-        #s1 = len(subset)
         subset = subset[(subset["Dest"] != "Exploded")] # Skip objects that exploded in orbit, as we can't accurately estimate the emissions.
-        #s2 = len(subset)
-        #print(f"{s1-s2} exploded objects removed.")
 
         # Extract the arrays before looping.
         cols = ["DDate","Converted_Tag","Name","Type","Inc","Dest","Apogee","Status","DryMass","#JCAT","Bus","Parent","PLName","Mass","State","Owner"]
@@ -840,6 +837,17 @@ class build_reentry_list:
             elif (jsr_name == "Starship Super Heavy") and jsr_id in ["2024-U03","2024-U06","2025-U03","2025-U04"]:
                 # Controlled soft splashdowns in the Gulf.
                 burnup = "Partial"
+                
+            NOT_LV_FAIRING = ["s-12 experiment fairing", # Gemini experiment fairing
+                "nose fairing",            # Gemini spacecraft fairing
+                "horizon sensor fairing",  # Gemini spacecraft fairing
+                "kosmos-316",              # Spacecraft object, not part of the 11K69 fairing.
+                "kosmos-1867"              # Spacecraft object, not part of the 11K69 fairing.
+                ]
+            
+            def is_lv_fairing(name):
+                name = name.lower()
+                return ("fairing" in name or "plf" in name) and not any(s in name for s in NOT_LV_FAIRING)
             
             # Handle categories.
             if jsr_type[0] == "R":
@@ -876,6 +884,8 @@ class build_reentry_list:
                     raise ValueError(f"Unknown reentry category for {jsr_id} - {jsr_type}")
             elif "Starship FT-" in jsr_name:
                 reentry_category = "S2"
+            elif is_lv_fairing(jsr_name):
+                reentry_category = "F"
             else:
                 reentry_category = jsr_type[0]
 
@@ -1297,7 +1307,7 @@ class build_reentry_list:
             return ("fairing" in name or "plf" in name) and not any(s in name for s in NOT_LV_FAIRING)
 
         # Precompute reusable masks
-        is_fairing      = self.df_reentry["name"].map(is_lv_fairing)
+        is_fairing      = self.df_reentry["category"].isin(["F"])
         is_payload_comp = self.df_reentry["category"].isin(["C", "P", "S"])
         is_lower_stage  = self.df_reentry["category"].isin(["S0", "S1"])
         is_upper_stage  = self.df_reentry["category"].isin(["S2", "S3", "S4", "S5"])
@@ -1364,7 +1374,7 @@ class build_reentry_list:
         for idx, row in self.df_reentry.iterrows():
             
             # Is this a stage or fairing from a successful launch?
-            if (row["category"].startswith("S") or is_lv_fairing(row["name"])):
+            if (row["category"].startswith("S") or row["category"] == "F"):
 
                 rocket_tuple = dsl_lookup.get(row["id"][:8])
                 rocket_row = dsr_lookup.get(rocket_tuple)

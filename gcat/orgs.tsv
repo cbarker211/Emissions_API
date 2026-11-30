@@ -1,5 +1,5 @@
 #Code	UCode	StateCode	Type	Class	TStart	TStop	ShortName	Name	Location	Longitude	Latitude	Error	Parent	ShortEName	EName	UName
-# Updated 2026 Nov 19 0315:54
+# Updated 2026 Nov 30 1740:07
 EARTH	EARTH	EARTH	AP	C	-	-	Earth	Earth	Earth	-	-	0.0200 	-	Earth (Terra)	Earth	Earth
 LUNA	LUNA	LUNA	AP	C	-	-	Luna	Luna	Luna	-	-	0.0200 	-	Moon	Moon	Luna
 SSYS	SSYS	SSYS	AP	C	-	-	Solar System	Solar System natural celestial objects	Sol	-	-	0.0200 	-	Solar System	Solar System natural celestial objects	Solar System
@@ -59,6 +59,7 @@ CN-NM	CN-NM	CN	CYP	C	1949 Oct  1	-	Nei Menggu	Nei Menggu Zhizhiqu	Hohhot	    111
 CN-QH	CN-QH	CN	CYP	C	1949 Oct  1	-	Qinghai	Qinghai sheng	Xining	    101.7800 	   36.6200 	0.0200 	CN	Qinghai	Qinghai Province	青海省
 CN-SC	CN-SC	CN	CYP	C	1949 Oct  1	-	Sichuan	Sichuan sheng	Chengdu	    104.0600 	   30.6600 	0.0200 	CN	Sichuan	Sichuan Province	四川省
 CN-SD	CN-SD	CN	CYP	C	1949 Oct  1	-	Shandong	Shandong sheng	Jinan	    117.0200 	   36.6700 	0.0200 	CN	Shandong	Shandong Province	山东省
+CN-SN	CN-SN	CN	CYP	C	1949 Oct  1	-	Shaanxi	Shaanxi sheng	Xi'an	    108.9400 	   34.2600 	0.0200 	CN	Shaanxi	Shaanxi Province	陕西省
 CN-SX	CN-SX	CN	CYP	C	1949 Oct  1	-	Shanxi	Shanxi sheng	Taiyuan	    112.5500 	   37.8700 	0.0200 	CN	Shanxi	Shanxi Province	山西省
 CN-TJ	CN-TJ	CN	CYP	C	1949 Oct  1	-	Tianjin	Tianjin	Tianjin	    117.2100 	   39.1300 	0.0200 	CN	Tianjin	Tianjin Municipality	天津
 CN-YN	CN-YN	CN	CYP	C	1949 Oct  1	-	Yunnan	Yunnan sheng	Kunming	    102.7100 	   25.0500 	0.0200 	CN	Yunnan	Yunnan Province	云南省
@@ -1788,7 +1789,7 @@ IMBP	IMBP	SU	O	C	1963	-	IMBP	Institut mediko-biologicheskikh problem	Moskva	    
 IMD	IMD	IN	O	C	1875	-	IMD	India Meteorological Department, New Delhi	New Delhi	     77.2100 	   28.6200 	0.0200 	-	-	-	India Meteorological Department, New Delhia
 IMDP	IMDP	IN	S	C	1928	-	IMD-Pune	India Meteorological Department, Pune	Pune	     73.8600 	   18.5200 	0.0200 	IMD	-	-	India Meteorological Department, Pune
 IMGW	PIHM	PL	-	C	1973	-	IMGW	Instytut Meteorologii i Gospodarki Wodnej	Warszawa	     21.0200 	   52.2300 	0.0200 	-	-	Institute of Meteorology and Water Management	Instytut Meteorologii i Gospodarki Wodnej
-IMICAS	IMICAS	CN	PL	C	2017 Jan	-	IMI/CAS	Zhongguo kexueyuan weixiao weixing chuangxin yanjiuyuan	Shanghai	    121.4700 	   31.2300 	0.0200 	SECM	-	Institute of Microsatellite Innovation, CAS	中国科学院微小卫星创新研究院
+IMICAS	SECM	CN	PL	C	2017 Sep	-	IMI/CAS	Zhongguo kexueyuan weixiao weixing chuangxin yanjiuyuan	Shanghai	    121.4700 	   31.2300 	0.0200 	SECM	-	Institute of Microsatellite Innovation, CAS	中国科学院微小卫星创新研究院
 IMIS	IMIS	UK	LV/E	D	1952	-	IMI Summerfield	IMI Summerfield Rocket Research Station	Kidderminster:Summerfield	     -1.9400 	   52.4800 	0.0200 	-	-	-	IMI Summerfield Rocket Research Station
 IMPUL	IMPUL	US	O/PL	B	2021	-	Impulse Space	Impulse Space Propulsion	El Segundo, California	   -118.4100 	   33.9200 	0.0200 	-	-	-	Impulse Space Propulsion
 INAF	INAF	IN	O	D	1932	-	Indian AF	Indian Air Force	New Delhi	     77.2100 	   28.6200 	0.0200 	-	-	-	Indian Air Force
@@ -3158,7 +3159,7 @@ SEALE	SEALP	RU	LA	B	2010	2018 Apr	Sea Launch	RKK Energia, Sea Launch assets	Mosk
 SEALN	SEAL	CH	LA	B	2014 Apr	2018 Apr	Sea Launch	Sea Launch AG	Nyon, Vaud	      6.2300 	   46.3800 	0.0200 	RKKE	-	-	Sea Launch AG
 SEALN7	SEAL	CH	LA	B	2018 Apr	-	Sea Launch	Sea Launch AG	Nyon, Vaud	      6.2300 	   46.3800 	0.0200 	S7	-	-	Sea Launch AG
 SEALP	SEALP	US	O/LA	B	2000 Sep	2010	SeaLaunch	Sea Launch Limited Partnership	Long Beach, California	   -118.2000 	   33.7700 	0.0200 	-	-	-	Sea Launch Limited Partnership
-SECM	SECM	CN	O/PL	A	2003	-	SECM	Shanghai weixiao weixing gongcheng zhongxin	Shanghai	    121.4700 	   31.2300 	0.0200 	SIMIT	-	Shanghai Engineering Center for Microsatellites, SIMIT	上海微小卫星工程中心
+SECM	SECM	CN	O/PL	A	2003 Dec	2017 Sep	SECM	Shanghai weixiao weixing gongcheng zhongxin	Shanghai	    121.4700 	   31.2300 	0.0200 	SIMIT	-	Shanghai Engineering Center for Microsatellites, SIMIT	上海微小卫星工程中心
 SECT	SECT	F	LA/W/S	D	-	-	SECT	Service d'Equipement de Champs de Tir	Paris?	      2.3000 	   48.8600 	0.0200 	-	-	-	Service des Équipements des Champs de Tir
 SEDENA	SEDENA	MX	O	D	1934	-	SEDENA	Secreteria de la Defensa Nacional	Ciudad de Mexico	    -99.1300 	   19.4300 	0.0200 	-	-	Mexico Secretariat of National Defense	Secretaría de la Defensa Nacional
 SEDSH	SEDSH	US	O/PL	A	-	-	SEDS-HSV	Students for the Exploration and Development of Space (HSV)	Huntsville, Alabama	    -86.5900 	   34.7300 	0.0200 	-	-	-	Students for the Exploration and Development of Space (HSV)
