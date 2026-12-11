@@ -1,5 +1,5 @@
 #Code	UCode	StateCode	Type	Class	TStart	TStop	ShortName	Name	Location	Longitude	Latitude	Error	Parent	ShortEName	EName	UName
-# Updated 2026 Nov 30 1740:07
+# Updated 2026 Dec  8 0123:16
 EARTH	EARTH	EARTH	AP	C	-	-	Earth	Earth	Earth	-	-	0.0200 	-	Earth (Terra)	Earth	Earth
 LUNA	LUNA	LUNA	AP	C	-	-	Luna	Luna	Luna	-	-	0.0200 	-	Moon	Moon	Luna
 SSYS	SSYS	SSYS	AP	C	-	-	Solar System	Solar System natural celestial objects	Sol	-	-	0.0200 	-	Solar System	Solar System natural celestial objects	Solar System
@@ -628,7 +628,8 @@ ASI	ASI	I	O/LA/S	C	1988	-	ASI	Agenzia Spaziale Italiana	Roma	     12.4900 	   41
 ASIA	ASIA	HK	O	B	1988	-	Asiasat	Yazhou weixing youxian gongsi (Yazhou weixing, AsiaSat)	Hong Kong	    114.2000 	   22.3000 	0.0200 	-	-	Asia Satellite Telecom, Hong Kong	亞洲衛星有限公司
 ASID	ASID	UK	E	B	1927?	1960	Armstrong Sid.	Armstrong Siddeley	Coventry	     -1.5100 	   52.4100 	0.0200 	-	-	-	Armstrong Siddeley
 ASL	ASL	US	LA/S	D	1958?	-	ASL	US Army Atmospheric Sciences Laboratory	White Sands, New Mexico	   -106.3800 	   32.4000 	0.0200 	WSMR	-	-	US Army Atmospheric Sciences Laboratory
-ASPLB	ASPLB	B	O	B	2020 Jun	-	Aerospacelab	Aerospacelab	Brussels:Mont-Saint-Guibert	      4.6200 	   40.6300 	0.0200 	-	-	-	Aerospacelab
+ASPLB	ASPLB	B	O	B	2020 Jun	2026 Nov	Aerospacelab	Aerospacelab	Brussels:Louvain-la-neuve	      4.6800 	   50.6700 	0.0200 	-	-	-	Aerospacelab
+ECTRO	ASPLB	B	O	B	2026 Nov	-	Aerospacelab	Aerospacelab	Brussels:Louvain-la-neuve	      4.6800 	   50.6700 	0.0200 	-	-	-	Ectro
 ASTA	ASTA	US	PL	B	1972	1999 Jan	AstroA	Spar Astro Aerospace, Carpinteria	Carpinteria, California	   -119.4900 	   34.4000 	0.0200 	-	-	-	Spar Astro Aerospace, Carpinteria
 ASTBT	ASTBT	US	PL	B	2007	-	Astrobotic	Astrobotic Technology Inc.	Pittsburgh, Pennsylvania	    -79.9800 	   40.4400 	0.0200 	-	-	-	Astrobotic Technology Inc.
 ASTD	ERNO	D	O/LA/LV/PL/S	B	2000 Jul 10	2003 Jun 16	Astrium	Astrium (D), Bremen	Bremen	      8.3000 	   53.0800 	0.0200 	-	-	-	Astrium (D), Bremen
@@ -1251,6 +1252,7 @@ ECHOM	ECHOM	IE	O	B	2015 Mar	-	Echostar Mobile	Echostar Mobile	Dublin	     -6.270
 ECLIP	ECLIP	US	PL	B	2001	-	Ecliptic	Ecliptic Enterprises	Pasadena, California	   -118.1300 	   34.1600 	0.0200 	-	-	-	Ecliptic Enterprises
 ECMLS	EXOL	D	PL	B	2009	2019 Jan	ECM Launch	ECM Launch Services	Berlin	     13.5500 	   52.4400 	0.0200 	-	-	-	ECM Launch Services
 ECOM	SRDL	US	-	D	1962 Aug	1978	USA ECOM	US Army Electronics Command	Ft Monmouth, NJ	    -74.0500 	   40.3100 	0.0200 	USA	-	-	US Army Electronics Command
+ECTROC	ECTROC	B	O	B	2026 Nov	-	Ectro	Ectro/Charleroi factory	Charleroi	      4.4500 	   50.4000 	0.0200 	ECTRO	-	-	Ectro/Charleroi factory
 EDA	EDA	CA	O	B	2020	-	EarthDaily	EarthDaily Analytics	Vancouver, British Columbia	   -123.1000 	   49.2500 	0.0200 	-	-	-	EarthDaily Analytics
 EDISF	EDISF	P	O	B	2015?	-	Edisoft	Thales Edisoft Portugal S.A.	Lisboa:Paco de Arcos	     -9.2900 	   38.7000 	0.0200 	THALES	-	-	Thales Edisoft Portugal S.A.
 EDLS	EDLS	US	PL	B	1953	-	EDL-Sylvania	Electronics Defense Laboratory-Sylvania	San Jose:Mountain View, California	   -122.0800 	   37.3900 	0.0200 	-	-	-	Electronics Defense Laboratory-Sylvania
@@ -1700,7 +1702,7 @@ HUMS	HUMS	US	LV	B	1951	1997	Hughes Missiles	Hughes Missile Systems, AF Plant 44	
 HUNOR	HUNOR	HU	O	C	2024	-	HUNOR	Hungarian To Orbit Program	Budapest	     19.0500 	   47.4900 	0.0200 	MUI	-	-	Hungarian To Orbit Program
 HUNTE	HUNTE	UK	-	B	1957	2001 Oct	Hunting Eng.	Hunting Engineering	Ampthill, Bedfordshire	     -0.4900 	   52.0300 	0.0200 	-	-	-	Hunting Engineering
 HUOPI	HUOPI	CN	O	B	2020?	-	Huoyan Pi	Huojian pi (Huzhou) hangtian keji YG	Beijing	    116.2600 	   40.0700 	0.0200 	-	Rocket Pi	Rocket Pi Space Technology Ltd	火箭派（湖州）航天科技有限公司
-HUOYAN	HUOYAN	CN	O	B	2019	-	Huoyan	Huoyan weizhi shuzhi keji fuwu YG	Shanghai	    121.4700 	   31.2300 	0.0200 	-	-	Huoyan Position Digital Intelligence Tech Service Co Ltd.	火眼位置数智科技服务有限公司
+HUOYAN	HUOYAN	CN	O	B	2019	-	Huoyan	Huoyan weizhi shuzhi keji fuwu YG	Shanghai	    121.4700 	   31.2300 	0.0200 	-	Insight Position	Huoyan Position Digital Intelligence Tech Service Co Ltd.	火眼位置数智科技服务有限公司
 HUPO	GDPO	US	LV	B	1992 May	1994	Hughes-Pomona	Hughes Missile Systems Co. Pomona	Pomona, California	   -117.7600 	   34.0600 	0.0200 	-	-	-	Hughes Missile Systems Co. Pomona
 HUS	HUS	J	O	A	1967	-	Hokkaido U.Sci.	Hokkaido kagaku daigaku	Sapporo, Hokkaido	    141.2500 	   43.1300 	0.0200 	-	-	Hokkaido University of Science	北海道科学大学
 HUSAT	HUSAT	CN	O	B	2024?	-	Hunan Saidlet	Hunan saideleite weixing zhineng zhizhao gongchang	Zhuzhou, Hunan	    113.1300 	   27.8300 	0.0200 	-	-	Hunan Satellite Intelligent Manufacturing Factory	湖南赛德雷特卫星智能制造工厂

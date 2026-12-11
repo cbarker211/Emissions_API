@@ -379,6 +379,7 @@ class import_launches:
                     f"Stage{j} Fuel Type":       "",
                     f"Stage{j} Propellant Mass": 0,
                     f"Stage{j} Stage Mass":      0,
+                    f"Stage{j} Propellant Uncertainty": 0,
                 })
             ratio_stages, stage_names = {}, {}
             rocket_oxidisers = set()
@@ -414,6 +415,7 @@ class import_launches:
                 # Get the dry mass and wet mass and handle.
                 dry_mass    = df_stage["Dry_Mass"].values[0].replace("?","").strip()
                 launch_mass = df_stage["Launch_Mass"].values[0].replace("?","").strip()
+                lm_un, dm_un = 0.0, 0.0
                 dry_mass    = None if dry_mass    == '-' or pd.isna(dry_mass)    else float(dry_mass)
                 launch_mass = None if launch_mass == '-' or pd.isna(launch_mass) else float(launch_mass)*1000
                 if stage_number > 0 and int(row["Multiplicity"]) != 1 and name not in ["Conestoga 1620", "NOTS EV1"]:
@@ -424,21 +426,29 @@ class import_launches:
                     temp_dict["Booster Number"] = int(row["Multiplicity"])
                 if dry_mass != None:
                     dry_mass    = dry_mass * int(row["Multiplicity"])
+                    dm_un = 0.2 * dry_mass if df_stage["Dry_Mass_Flag"].item().strip() == "?" else 0.04 * dry_mass
                 if launch_mass != None:
                     launch_mass = launch_mass * int(row["Multiplicity"])   
+                    lm_un = 0.2 * launch_mass if df_stage["Launch_Mass_Flag"].item().strip() == "?" else 0.04 * launch_mass
                 
                 # Going to use a constant mass ratio when we have the launch mass but not the dry.
                 # Jonathan McDowell said this is a reasonable estimate.
                 if launch_mass is not None and dry_mass is None:
                     dry_mass = launch_mass / 10
                     ratio_stages[stage_number] = dry_mass
+                    dm_un = 0
+                    # Scale the launch mass uncertainty to the propellant mass, and take into account error in the ratio.
+                    lm_un = np.sqrt((lm_un * 0.9)**2 + (0.07 * 0.9 * launch_mass)**2)
                 elif row["Stage_Name"] in ["Atlas Booster","Atlas B Booster","Atlas D Booster","Atlas E/F Booster"]:
                     # Atlas boosters were fed propellant from the main stage, so they essentially have zero propellant mass (dry mass = launch mass in GCAT).
                     # We shall include them as a stage with zero propellant mass, as we need the dry mass for the re-entry emissions.
+                    lm_un, dm_un = 0.0, 0.0
                     pass
                 elif dry_mass is not None and row["Stage_Name"] in ["NOTS 8in","NOTS 3in Sph."]:
                     # These have a zero launch mass.
                     launch_mass = dry_mass * 10 
+                    lm_un = dm_un * 9 # Same as for the opposite ratio case. Scale dry mass uncertainty to propellant. 
+                    dm_un = 0
                 elif launch_mass == dry_mass and not (launch_mass is None or launch_mass == 0):
                     print(f'Warning: Launch Mass is equal to Dry Mass for {row["Stage_Name"]} - {launch_mass}')
                 
@@ -461,6 +471,7 @@ class import_launches:
                 temp_dict[f"Stage{stage_number} Stage Mass"] = dry_mass
                 if dry_mass is not None and launch_mass is not None:
                     temp_dict[f"Stage{stage_number} Propellant Mass"] = launch_mass - dry_mass
+                    temp_dict[f"Stage{stage_number} Propellant Uncertainty"] = np.sqrt(lm_un**2 + dm_un**2)
 
                 stage_names[stage_number] = (row["Stage_Name"], int(row["Multiplicity"]))
 
@@ -574,6 +585,7 @@ class import_launches:
                 f"Stage{stage}_PropMass":  (f"Stage{stage} Propellant Mass", "kg"),
                 f"Stage{stage}_Fuel_Type": (f"Stage{stage} Fuel Type", None),
                 f"Stage{stage}_StageMass": (f"Stage{stage} Stage Mass", "kg"),
+                f"Stage{stage}_PropUncer": (f"Stage{stage} Propellant Uncertainty", "kg"),
             })
 
         # Build data arrays in one pass

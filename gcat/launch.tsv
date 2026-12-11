@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_JD	Launch_Date	LV_Type	Variant	Fairing	Flight_ID	Flight	Mission	FlightCode	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Perigee	Apogee	Apoflag	Inc	Azimuth	Range	RangeFlag	Dest	OrbMass	OrbPay	Agency	LaunchCode	FailCode	Group	Category	LTCite	Cite	Notes
-# Updated 2026 Nov 29 2212:43
+# Updated 2026 Dec  8 0123:43
 1942-A01  	2430523.95 	1942 Jun 13 1052	A-4	-	-	2	-	-	-	-	HVP	P7	-	-	      -	      1	 	-	   -	    -	 	-	   0.000 	   0.000 	WEHR	MF  	U	-	Test	TTaylor	-	-
 1942-A02  	2430587.97 	1942 Aug 16 1115	A-4	-	-	3	-	-	-	-	HVP	P7	-	-	      -	     11	 	-	   -	    -	 	-	   0.000 	   0.000 	WEHR	MF  	U	-	Test	Stuhlinger	RocketTeam	-
 1942-S01  	2430636.12 	1942 Oct  3 1458	A-4	-	-	4	-	-	-	-	HVP	P7	-	-	      -	     85	 	-	   -	    -	 	-	   0.000 	   0.000 	WEHR	MS  	-	-	Test	Stuhlinger	AE1961A	-
@@ -75269,7 +75269,7 @@
 2025-153 	2460879.38 	2025 Jul 22 2112	Falcon 9	FT5	-	510/B1090.6  F507	O3b mPOWER 9/10	O3b mPOWER 9/10	-	-	CC	LC40	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   3.400 	SPX	OS  	-	C	Sat MEO O	nasaspaceflight.com	-	-
 2025-154 	2460880.26 	2025 Jul 23 1813	Falcon 9	FT5	-	503/B1081.16 F508	TRACERS	TRACERS	-	-	VSFBS	SLC4E	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  15.500 	SPX	OS  	-	C	Sat SSO D	SpaceX	-	-
 2025-S35  	2460880.56 	2025 Jul 24 0130?	Terrier Oriole	?	-	MUFFIN	-	-	-	-	WI	-	-	-	      -	    100	?	-	   -	    -	 	-	   0.000 	   0.000 	MDA	SS  	-	-	Target?	Wire	-	-
-2025-155 	2460881.75 	2025 Jul 25 0554:04	Soyuz-2-1B	Fregat	-	K 15000-015	Ionosfera-M No. 3/4	Soyuz Rideshare 15	-	-	VOST	PU1S	-	-	     12	    196	 	 98.0 	   -	    -	 	-	   0.000 	   1.050 	GKLS	OS  	-	G	Sat SSO SD	russianspaceweb.com	-	-
+2025-155 	2460881.75 	2025 Jul 25 0554:04	Soyuz-2-1B	Fregat	-	K 15000-015	Ionosfera-M No. 3/4	Soyuz Rideshare 15	-	-	VOST	PU1S	-	-	     12	    196	 	 98.0 	   -	    -	 	-	   0.000 	   1.050 	GKLS	OS  	-	CO/G	Sat SSO SD	russianspaceweb.com	-	-
 2025-156 	2460882.59 	2025 Jul 26 0203:48	Vega C	-	-	VV27	CO3D/MicroCarb	CO3D/Microcarb	-	-	CSG	ZLV	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   1.320 	AE	OS  	-	G	Sat SSO D	spaceflightnow.com	-	-
 2025-157 	2460882.88 	2025 Jul 26 0901:40	Falcon 9	FT5	-	511/B1078.22 F509	Starlink-287	Starlink Group 10-26	V2MO 10-26 (28 Ku)	-	CC	LC40	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  16.100 	SPX	OS  	-	C M	Sat LEO D	nasaspaceflight.com	-	-
 2025-158 	2460883.69 	2025 Jul 27 0430:50	Falcon 9	FT5	-	512/B1075.19 F510	Starlink-288	Starlink Group 17-2	V2MO 17-2  (24 Ku)	-	VSFBS	SLC4E	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  13.800 	SPX	OS  	-	C M	Sat SSO D	SpaceX	-	-
@@ -75472,7 +75472,7 @@
 2025-310 	2461035.09 	2025 Dec 25 1411	Soyuz-2-1A	-	-	-	Obzor-R No. 1	Obzor-R No. 1	-	-	GIK-1	LC43/4?	-	-	    216	    629	 	 97.9 	   -	    -	 	-	   0.000 	   4.000 	VVKO	OS  	-	G	Sat SSO O	spaceflightnow.com	-	-
 2025-311 	2461035.48 	2025 Dec 25 2326	Chang Zheng 8A	-	-	Y6	WHDW 17	WHDW 17	-	-	HCSLS	LC1	-	-	    150	    924	 	 50.0 	   -	    -	 	-	   0.000 	   5.000 	CALT	OS  	-	G M	Sat GTO O	nasaspaceflight.com	-	-
 2025-312 	2461036.17 	2025 Dec 26 1607	Chang Zheng 3B	G2	-	Y113	FY4-03	FY4-03	-	-	XSC	LC2	-	-	    191	    300	?	 28.3 	   -	    -	 	-	   0.000 	   5.380 	CALT	OS  	-	G	Sat GTO O	nasaspaceflight.com	-	-
-2025-313 	2461038.05 	2025 Dec 28 1318:05	Soyuz-2-1B	Fregat	-	-	Aist-2T No. 1/2	Soyuz Rideshare 16	-	-	VOST	PU1S	-	-	     12	    196	 	 96.0 	   -	    -	 	-	   0.000 	   3.000 	GKLS/FKA	OS95  	S4P6	G	Sat SSO SD	nasaspaceflight.com	-	Some deploys to wrong orbit
+2025-313 	2461038.05 	2025 Dec 28 1318:05	Soyuz-2-1B	Fregat	-	-	Aist-2T No. 1/2	Soyuz Rideshare 16	-	-	VOST	PU1S	-	-	     12	    196	 	 96.0 	   -	    -	 	-	   0.000 	   3.000 	GKLS/FKA	OS95  	S4P6	CO/G	Sat SSO SD	nasaspaceflight.com	-	Some deploys to wrong orbit
 2025-314 	2461039.67 	2025 Dec 30 0412	Chang Zheng 4B	-	-	Y69	Tianhui-7	Tianhui-7	-	-	JQ	LC43/94	-	-	    480	    489	 	 97.4 	   -	    -	 	-	   0.000 	   2.500 	SAST	OS  	-	G	Sat SSO O	nasaspaceflight.com	-	-
 2025-315 	2461040.44 	2025 Dec 30 2240:07	Chang Zheng 7A	-	-	Y7	Shijian-29A/B	Shijian 29A/B	-	-	WEN	LC201	-	-	    192	    300	?	 19.7 	   -	    -	 	-	   0.000 	   5.000 	CALT	OS  	-	G	Sat GTO O	nasaspaceflight.com	-	-
 2026-001 	2461043.59 	2026 Jan  3 0209:16	Falcon 9	FT5	-	586/B1081.21 F584	CSG 3	COSMO-Skymed SG FM3	-	-	VSFBS	SLC4E	-	-	    622	    627	 	 97.9 	   -	    -	 	-	   0.000 	   2.200 	SPX	OS  	-	C/OG	Sat SSO D	Wire	-	-
@@ -75737,7 +75737,7 @@
 2026-S188  	2461122.50 	2026 Mar 23	Qiam-1	-	-	-	Vadeh Sadegh 4 Moj 76	-	-	-	IRAN	-	-	-	      -	    100	?	-	   -	    -	 	Israel?	   0.000 	   0.000 	IR	MS  	-	-	Weapon	Wire	-	-
 2026-S194  	2461122.50 	2026 Mar 23	Khorramshahr	-	-	-	Vadeh Sadegh 4 Moj 80	Khorramshahr-4	-	-	IRAN	-	-	-	      -	    300	?	-	   -	 1000	 	Israel?	   0.000 	   0.000 	IR	MS  	-	-	Weapon	Wire	-	-                2026 Mar 13
 2026-S187  	2461122.50 	2026 Mar 23	Zulfiqar	-	-	-	Vadeh Sadegh 4 Moj 76	-	-	-	IRAN	-	-	-	      -	    100	?	-	   -	    -	 	Gulf?	   0.000 	   0.000 	IR	MS  	-	-	Weapon	Wire	-	-
-2026-061 	2461123.23 	2026 Mar 23 1724	Soyuz-2-1B	-	-	-	Rassvet-3 G1	Rassvet-3 G1	-	-	GIK-1	LC43/4	-	-	    282	    317	 	 82.3 	   -	    -	 	-	   0.000 	   5.930 	GKLS	OS  	-	G	Sat LEO O	nasaspaceflight.com	-	-
+2026-061 	2461123.23 	2026 Mar 23 1724	Soyuz-2-1B	-	-	-	Rassvet-3 G1	Rassvet-3 G1	-	-	GIK-1	LC43/4	-	-	    282	    317	 	 82.3 	   -	    -	 	-	   0.000 	   5.930 	GKLS	OS  	-	CO	Sat LEO O	nasaspaceflight.com	-	-
 2026-S193  	2461123.50 	2026 Mar 24	Kheibar Shekan	?	-	(many)	Vadeh Sadegh 4 Moj 79	-	-	-	IRAN	-	-	-	      -	    300	?	-	   -	 2000	 	Israel	   0.000 	   0.000 	IR	MS  	-	-	Weapon	Wire	-	-
 2026-S195  	2461123.50 	2026 Mar 24	Kheibar Shekan	?	-	(many)	Vadeh Sadegh 4 Moj 80	-	-	-	IRAN	-	-	-	      -	    300	?	-	   -	 2000	 	Israel	   0.000 	   0.000 	IR	MS  	-	-	Weapon	Wire	-	-
 2026-S196  	2461123.50 	2026 Mar 24	Emad	-	-	-	Vadeh Sadegh 4 Moj 79	-	-	-	IRAN	-	-	-	      -	    400	?	-	   -	 1700	?	Israel	   0.000 	   0.000 	IR	MS  	-	-	Weapon	Wire	-	-
@@ -75908,7 +75908,7 @@
 2026-162 	2461236.12 	2026 Jul 14 1447:43	Soyuz-2-1A	-	-	F 15000-081	Soyuz MS-29	Soyuz 11F732A48 No. 759	ISS 75S	-	GIK-5	LC31	-	-	    185	    207	 	 51.7 	   -	    -	 	-	   0.000 	   7.500 	FKA	OS  	-	G	Sat ISS O	spaceflightnow.com	-	-
 2026-163 	2461238.36 	2026 Jul 16 2032:36	Falcon 9	FT5	-	xxx/B1103.4  F667	SDA T1TL-E	Tranche 1 TL-E	-	-	VSFBS	SLC4E	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  15.000 	SPX	OS  	-	CX/G M	Sat LEO D	SpaceX	-	-
 2026-164 	2461239.77 	2026 Jul 18 0635:30	Vikram-1	-	-	F1	Aagaman	Solaras-S3/SCOPE	-	-	SDSC	FLP	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.005 	SKYRT	OS  	-	C	Sat LEO O	youtube.com	-	-
-2026-165 	2461241.24 	2026 Jul 19 1750?	Soyuz-2-1B	-	-	-	Rassvet-3 G2	Rassvet-3 G2	-	-	GIK-1	LC43/4	-	-	    288	    324	 	 82.3 	   -	    -	 	-	   0.000 	   5.930 	GKLS	OS  	-	G	Sat LEO O	TLE	nasaspaceflight.com	-
+2026-165 	2461241.24 	2026 Jul 19 1750?	Soyuz-2-1B	-	-	-	Rassvet-3 G2	Rassvet-3 G2	-	-	GIK-1	LC43/4	-	-	    288	    324	 	 82.3 	   -	    -	 	-	   0.000 	   5.930 	GKLS	OS  	-	CO	Sat LEO O	TLE	nasaspaceflight.com	-
 2026-166 	2461243.12 	2026 Jul 21 1449:34	Falcon 9	FT5	-	xxx/B1082.23 F668	Starlink-411	Starlink Group 17-39	V2MO 17-39 (24 Ku)	-	VSFBS	SLC4E	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  13.800 	SPX	OS  	-	C M	Sat SSO D	SpaceX	-	-
 2026-167 	2461243.39 	2026 Jul 21 2115	Falcon 9	FT5	-	xxx/B1069.32 F669	MRV-1/MEP-1/2/3	MRV/MEP	-	-	CC	LC40	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   4.500 	SPX	OS  	-	C	Sat GTO O	SpaceX	-	-
 2026-168 	2461243.62 	2026 Jul 22 0254	Yinli-1	-	-	Y4	Dongpo/ZDG-3	-	-	DFHT	ECS	LP1	-	-	    525	    551	 	 97.5 	   -	    -	 	-	   0.000 	   0.800 	DFK	OS  	-	C	Sat SSO O	nasaspaceflight.com	-	-
@@ -75976,7 +75976,7 @@
 2026-A06  	2461300.24 	2026 Sep 16 1750?	Spaceship Two	-	-	VSS Unity	WK2-xxx/VG-034	Glide 11	N202VG-034	WK2	SPAM	RW16/34	SPAM	-	      -	     15	?	-	   -	    -	 	SPAM	   0.000 	   0.000 	VGX	YS  	-	VGX/Sturckow,Edgell	-	twitter.com	-	-
 2026-213 	2461300.52 	2026 Sep 17 0032	Chang Zheng 12	-	-	Y9	WHDW 25	WHDW 25	-	-	HCSLS	LC2	-	-	    180	    929	 	 50.0 	   -	    -	 	-	   0.000 	   2.000 	ZHSH/SAST	OS  	-	G M	Sat LEO P	nasaspaceflight.com	xinhuanet.com	-
 2026-214 	2461300.56 	2026 Sep 17 0129:18	Falcon 9	FT5	-	xxx/B1097.13 F689	USSF-259	SBST TH-1	TH-1 (17)	-	VSFBS	SLC4E	-	-	    300	    300	?	 80.0 	   -	    -	 	-	   0.000 	  16.000 	SPX	OS  	-	CX/G M	Sat LEO D	nasaspaceflight.com	-	-
-2026-215 	2461300.61 	2026 Sep 17 0240	Kuaizhou-11	-	-	Y3	Tianyi-51/52	Tianyi-51/52	-	-	JQ	LC43/95?	-	-	    498	    502	 	 55.0 	   -	    -	 	-	   0.000 	   0.500 	EXPACE	OS  	-	CO	Sat LEO D	nasaspaceflight.com	-	-
+2026-215 	2461300.61 	2026 Sep 17 0240	Kuaizhou-11	-	-	Y3	Tianyi-51/52	Tianyi-51/52	-	-	JQ	LC43/95?	-	-	    498	    502	 	 55.0 	   -	    -	 	-	   0.000 	   0.500 	EXPACE	OS  	-	CO	Sat LEO O	nasaspaceflight.com	-	-
 2026-216 	2461301.20 	2026 Sep 17 1650?	Soyuz-2-1B	Fregat	-	-	Kosmos-2620	Glonass	-	-	GIK-1	LC43/3	-	-	     56	    222	 	 64.8 	   -	    -	 	-	   0.000 	   5.930 	FKA	OS  	-	G	Sat MEO SO	nasaspaceflight.com	-	-
 2026-217 	2461302.64 	2026 Sep 19 0322	Electron	-	-	96	Owl by the Dozen	StriX-10	-	-	MAHIA	LC1B	-	-	    174	    572	 	 38.2 	   -	    -	 	-	   0.000 	   0.150 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-218 	2461302.95 	2026 Sep 19 1050	Chang Zheng 2D	-	-	Y104	Hongtu 2-13/16	PIESAT 2-13 to 16	-	-	JQ	LC43/94	-	-	    518	    533	 	 97.5 	   -	    -	 	-	   0.000 	   1.200 	SAST	OS  	-	G	Sat SSO L	nasaspaceflight.com	-	-
@@ -76019,6 +76019,7 @@
 2026-S266  	2461341.50 	2026 Oct 28	Bulava	-	-	-	3M30 UBP	4 BB	-	K-553	OMLA	-	-	-	      -	   1000	?	-	   -	    -	 	Chiza	   0.000 	   0.000 	VMF	MS  	-	-	OT	Wire	-	-
 2026-245 	2461344.26 	2026 Oct 30 1821	GSLV Mk II	c	-	GSLV-F18	NVS-03	IRNSS-1L	-	-	SHAR	SLP	-	-	    178	  37896	 	 20.7 	   -	    -	 	-	   0.000 	   2.232 	ISRO/NSIL	OS  	-	CO/G	Sat GTO O	Wire	-	-
 2026-246 	2461344.67 	2026 Oct 31 0404:34	Falcon 9	FT5	-	xxx/B1093.18 F701	Starlink-429	Starlink Group 15-18	V2MO 15-18 (27 Ku)	-	VSFBS	SLC4E	-	-	    135	    271	 	 70.0 	   -	    -	 	-	   0.000 	  15.500 	SPX	OS  	-	C M	Sat LEO D	SpaceX	-	-
+2026-S270  	2461344.71 	2026 Oct 31 0500?	DF-31	?	-	-	Target missile	-	-	-	TYSC	-	-	-	   1000	   3000	?	-	   -	    -	 	-	   0.000 	   0.000 	PLA2AC	MS  	-	-	Test	sattrackcam.blogspot	-	-
 2026-247 	2461347.20 	2026 Nov  2 1641	Electron	-	-	99	The Sea God Surveys	QPS-SAR-20	-	-	MAHIA	LC1A	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-248 	2461347.51 	2026 Nov  3 0015:18	Lijian-2	-	-	Y2	Qianfan Jigui 21	Qianfan Jigui 21	-	-	JQ	LC140	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   5.000 	ZKYT	OS  	-	C M	Sat LEO O	nasaspaceflight.com	-	-
 2026-S267  	2461348.50 	2026 Nov  4?	SyLEx	-	-	2	DGA Test payload	-	-	-	CEL	-	-	-	      -	    200	?	-	   -	    -	 	-	   0.000 	   0.000 	ARIG	SS  	-	-	Test	nasaspaceflight.com	Wire	-
@@ -76047,5 +76048,13 @@
 2026-267 	2461370.90 	2026 Nov 26 0938	Chang Zheng 2D	-	-	Y113	Yaogan 49 01 zu	YG49-01	-	-	XSC	-	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   1.000 	SAST	OS  	-	G	Sat LEO O	nasaspaceflight.com	-	-
 2026-268 	2461371.51 	2026 Nov 27 0015	Electron	-	-	101	Night Owls Never Sleep	StriX-13	-	-	MAHIA	LC1B	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-269 	2461372.05 	2026 Nov 27 1305	Chang Zheng 6A	-	-	Y31	Yaogan 50-04	Yaogan 50-04	-	-	TYSC	LC9A	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   2.000 	SAST	OS  	-	G	Sat LEO O	nasaspaceflight.com	-	-
+2026-S271  	2461373.50 	2026 Nov 29?	Trident D-5	-	-	FCET?	-    (193s)	-	-	SSBN-UNK	WTR	LP14B	-	-	      -	   1800	?	-	   -	 7950	?	POR B1	   0.000 	   0.000 	USNSSP	MS  	-	-	OT	JCM	-	-
 2026-270 	2461373.66 	2026 Nov 29 0353	Chang Zheng 6C	-	-	Y3	ZK-12/13	ZK-12/13	-	-	TYSC	LC16A	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.150 	ZHSH/SAST	OS  	-	G/C	Sat SSO L	nasaspaceflight.com	-	-
 2026-271 	2461374.16 	2026 Nov 29 1547:23	Falcon 9	FT5	-	xxx/B1096.9  F707	Cygnus NG-25	Cygnus NG-25	-	-	CC	LC40	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  12.000 	SPX	OS  	-	CX	Sat ISS D	Wire	-	-
+2026-272 	2461374.68 	2026 Nov 30 0422:05	Falcon 9	FT5	-	xxx/B1082.27 F708	USSF-380	SBST R-7	R-7 (23)	-	VSFBS	SLC4E	-	-	    300	    300	?	 70.0 	   -	    -	 	-	   0.000 	  16.000 	SPX	OS  	-	CX/G M	Sat LEO D	nasaspaceflight.com	-	-
+2026-273 	2461375.58 	2026 Dec  1 0149	Lijian-1	-	-	Y17	Tiangang Xitong 01	-	-	DFHT	YJ	LP4	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.800 	ZKYT	OS  	-	C	Sat SSO O	nasaspaceflight.com	-	-
+2026-274 	2461377.00 	2026 Dec  2 1156	Kuaizhou-11	-	-	Y10	Haidian-1	Dier-6/Dier-11	-	-	JQ	LC43/95?	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.500 	EXPACE	OS  	-	CO	Sat LEO D	nasaspaceflight.com	-	-
+2026-275 	2461377.65 	2026 Dec  3 0330?	Soyuz-2-1B	-	-	-	Rassvet-3 G3	Rassvet-3 G3	-	-	GIK-1	LC43/4	-	-	    288	    324	 	 82.3 	   -	    -	 	-	   0.000 	   5.930 	GKLS	OS  	-	CO	Sat LEO O	telegram.ru	nasaspaceflight.com	-
+2026-276 	2461379.04 	2026 Dec  4 1255	Falcon 9	FT5	-	xxx/B1090.15 F709	MDA CHORUS	MDA CHORUS	-	-	CC	LC40	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   2.660 	SPX	OS  	-	C	Sat LEO D	Wire	-	-
+2026-277 	2461380.38 	2026 Dec  5 2100	Falcon 9	FT5	-	xxx/B1088.21 F710	NROL-132	NRO Starshield A10	NRO PA16	-	VSFBS	SLC4E	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	  16.000 	SPX	OS  	-	CX/G M	Sat LEO D	nasaspaceflight.com	-	-
+2026-278 	2461382.16 	2026 Dec  7 1550	Falcon 9	FT5	-	xxx/B1095.9  F711	OneWeb L21	OneWeb L21	-	-	VSFBS	SLC4E	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   3.000 	SPX	OS  	-	C M	Sat LEO D	SpaceX	-	-
